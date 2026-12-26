@@ -1,0 +1,2339 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>安妮格思 ONYX｜戶外防風簾、百葉窗、室內捲簾</title>
+  <meta name="description" content="安妮格思 ONYX 提供戶外防風簾、百葉窗與室內捲簾，依每扇窗與陽台的尺寸訂做，從到府丈量到安裝一次到位。歡迎來台北展示中心參觀。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="安妮格思 ONYX">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="安妮格思 ONYX｜戶外防風簾、百葉窗、室內捲簾">
+  <meta property="og:description" content="安妮格思 ONYX 提供戶外防風簾、百葉窗與室內捲簾，依每扇窗與陽台的尺寸訂做，從到府丈量到安裝一次到位。歡迎來台北展示中心參觀。">
+  <meta property="og:image" content="https://onyxshutters.com.tw/images/tw/hero-balcony.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600&family=Libre+Baskerville:wght@700&family=Roboto:wght@300;400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-raised: #f4f3f1;
+      --bg-showroom: #f4f3f1;
+      --bg-closing: #f4f3f1;
+      --bg-hero-fallback: #e8e6e3;
+      --bg-custom-fallback: #f4f3f1;
+      --bg-photo-fallback: #e8e6e3;
+
+      --ink-primary: #231c16;
+      --ink-white: #000000;
+      --ink-dark: #231c16;
+      --ink-muted: #54483e;
+      --ink-tab-inactive: #5f5247;
+      --ink-tab-active: #33291f;
+      --ink-showroom: #33291f;
+      --ink-legal: #5f5247;
+
+      --rule-main: #d6d3cf;
+      --rule-custom: #e6e4e1;
+      --rule-active: #5f5247;
+
+      --btn-bg: transparent;
+      --btn-arrow: #231c16;
+
+      --accent: #e3672d;
+      --accent-hover: #7f320b;
+
+      --text-label: 14px;
+      --text-body: 18px;
+      --text-card-title: 30px;
+
+      --gutter: 40px;
+      --font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Libre Baskerville', Georgia, serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      overflow-x: hidden;
+      line-height: 1.25;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    /* Arrow Icon */
+    .arrow-icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      color: var(--btn-arrow);
+      transition: transform 180ms ease-out;
+    }
+
+    /* Black Arrow Button */
+    .btn-arrow {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--btn-bg);
+      border: 1px solid var(--rule-main);
+      padding: 12px 22px;
+      min-height: 52px;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--btn-arrow);
+      transition: border-color 180ms ease, background-color 120ms ease;
+    }
+
+    .btn-arrow .arrow-icon {
+      margin-left: 10px;
+    }
+
+    .btn-arrow:hover {
+      border-color: var(--rule-active);
+    }
+
+    .btn-arrow:hover .arrow-icon {
+      transform: translateX(4px);
+    }
+
+    .btn-arrow:active {
+      background-color: var(--ink-dark);
+    }
+
+    /* Header */
+    .site-header {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px var(--gutter);
+    }
+
+    .header-rule {
+      position: absolute;
+      left: var(--gutter);
+      right: var(--gutter);
+      bottom: 0;
+      height: 1px;
+      background-color: var(--rule-main);
+      transform-origin: left center;
+      transform: scaleX(0);
+      animation: drawRule 600ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .wordmark {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 34px;
+      letter-spacing: -2px;
+      color: var(--ink-primary);
+      line-height: 1;
+      user-select: none;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      margin-left: 48px;
+      gap: 28px;
+    }
+
+    .main-nav a {
+      font-size: var(--text-label);
+      line-height: 20px;
+      color: var(--ink-muted);
+      font-size: 16px;
+      transition: color 150ms ease;
+    }
+
+    .main-nav a:hover {
+      color: var(--ink-primary);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .sign-in-link {
+      font-size: 16px;
+      line-height: 20px;
+      color: var(--ink-muted);
+      transition: color 150ms ease;
+    }
+
+    .sign-in-link:hover {
+      color: var(--ink-primary);
+    }
+
+    .btn-header-partner {
+      background-color: var(--accent-text);
+      color: var(--bg-page);
+      font-size: var(--text-label);
+      line-height: 20px;
+      font-weight: 400;
+      padding: 10px 16px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 150ms ease;
+    }
+
+    .btn-header-partner:hover {
+      opacity: 0.9;
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      font-size: var(--text-label);
+      line-height: 20px;
+      color: var(--ink-primary);
+      padding: 8px 0;
+    }
+
+
+    /* Menu icon: three lines that turn into an X when the menu is open */
+    .mobile-menu-toggle .menu-icon { display: block; stroke: currentColor; stroke-width: 2; stroke-linecap: round; fill: none; overflow: visible; }
+    .mobile-menu-toggle .menu-icon path { transition: transform 200ms ease, opacity 150ms ease; transform-box: fill-box; transform-origin: center; }
+    .mobile-menu-toggle[aria-expanded="true"] .menu-icon__top { transform: translateY(5px) rotate(45deg); }
+    .mobile-menu-toggle[aria-expanded="true"] .menu-icon__mid { opacity: 0; }
+    .mobile-menu-toggle[aria-expanded="true"] .menu-icon__bot { transform: translateY(-5px) rotate(-45deg); }
+    @media (prefers-reduced-motion: reduce) { .mobile-menu-toggle .menu-icon path { transition: none; } }
+
+    /* Shared */
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    section[id] { scroll-margin-top: 16px; }
+
+    .btn-primary { background-color: var(--accent-text); border-color: var(--accent-text); color: var(--bg-page); }
+    .btn-primary .arrow-icon { color: var(--bg-page); }
+    .btn-primary:hover { background-color: var(--accent-hover); border-color: var(--accent-hover); }
+    .btn-primary:active { background-color: var(--accent-text); }
+
+    .media { position: relative; overflow: hidden; background-color: var(--bg-photo-fallback); }
+
+    .standin-tag {
+      position: absolute; top: 12px; right: 12px; z-index: 2;
+      background: var(--bg-closing); color: var(--ink-primary);
+      border: 1px dashed var(--accent);
+      font-size: var(--text-label); line-height: 20px; padding: 4px 10px;
+    }
+
+    .photo-needed {
+      width: 100%; height: 100%; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 8px; padding: 24px; text-align: center;
+      border: 2px dashed var(--rule-main); font-size: var(--text-body); line-height: 26px; color: var(--ink-muted);
+    }
+    .photo-needed strong { color: var(--accent); }
+
+    /* Hero */
+    .hero { padding-top: 56px; }
+    .hero-top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: end; }
+    .hero-headline { font-size: 80px; line-height: 82px; font-weight: 300; letter-spacing: -1.6px; }
+    .hero-headline em { font-style: normal; color: var(--accent); }
+    .hero-sub { font-size: 20px; line-height: 30px; color: var(--ink-muted); }
+    .hero-cta-wrap { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+    .hero-gallery {
+      margin-top: 40px; display: grid; gap: 12px;
+      grid-template-columns: 1.9fr 1fr; grid-template-rows: 290px 290px;
+    }
+    .hero-tile { display: block; }
+    .hero-tile--main { grid-row: span 2; }
+    .hero-tile img { animation: heroSettle 1600ms cubic-bezier(0.22, 1, 0.36, 1) both; transition: transform 500ms ease; }
+    .hero-tile:hover img { transform: scale(1.03); }
+    .hero-tile-label {
+      position: absolute; left: 0; bottom: 0; z-index: 2; display: flex; align-items: center; gap: 12px;
+      background: var(--bg-page); padding: 14px 20px; font-size: 22px; line-height: 28px;
+    }
+
+    /* Partner Statement */
+    .partner-statement {
+      padding-top: 96px;
+      padding-bottom: 84px;
+    }
+
+    .partner-statement-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 64px;
+      align-items: end;
+    }
+
+    .partner-statement-inner {
+      max-width: 620px;
+      min-width: 0;
+    }
+
+    .section-headline {
+      font-size: 56px;
+      line-height: 58px;
+      font-weight: 300;
+      letter-spacing: -1.6px;
+      color: var(--ink-primary);
+    }
+
+    .partner-statement-sub {
+      margin-top: 24px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    .partner-statement .btn-arrow {
+      margin-top: 28px;
+    }
+
+    /* Ethos Pillars (Authorized Dealers + Family-Owned) */
+    .ethos-stack {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--rule-main);
+    }
+
+    .ethos-item {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--rule-custom);
+    }
+
+    .ethos-label {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-active);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ethos-index {
+      font-size: var(--text-label);
+      line-height: 20px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0;
+    }
+
+    .ethos-copy {
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+      max-width: 460px;
+    }
+
+    /* Stats Band */
+    .stats-section {
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+
+    .stats-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--rule-main);
+      padding-bottom: 18px;
+      margin-bottom: 0;
+    }
+
+    .stats-kicker {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-active);
+    }
+
+    .stats-note {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-inactive);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-left: 1px solid var(--rule-custom);
+    }
+
+    .stat-cell {
+      padding: 36px 28px 34px;
+      border-right: 1px solid var(--rule-custom);
+      border-bottom: 1px solid var(--rule-custom);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 176px;
+      transition: background-color 180ms ease;
+    }
+
+    .stat-cell:hover {
+      background-color: var(--bg-raised);
+    }
+
+    .stat-value {
+      font-size: 56px;
+      line-height: 58px;
+      font-weight: 300;
+      letter-spacing: -1.6px;
+      color: var(--ink-primary);
+    }
+
+    .stat-label {
+      margin-top: 20px;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-muted);
+      max-width: 220px;
+    }
+
+    /* Shared text styles */
+    .lead-text { font-size: var(--text-body); line-height: 28px; color: var(--ink-muted); }
+    .card-title { font-size: var(--text-card-title); line-height: 36px; font-weight: 300; }
+
+    /* Showroom Band */
+    .showroom-band { display: grid; grid-template-columns: 1.5fr 1fr; background: var(--bg-showroom); }
+    .showroom-band .media { min-height: 600px; }
+    .showroom-band .media img { position: absolute; inset: 0; }
+    .sr-slides { touch-action: pan-y; }
+    .sr-slides .sr-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s ease; }
+    .sr-slides .sr-slide.is-active { opacity: 1; }
+    .sr-slides::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 132px; z-index: 1; background: linear-gradient(to top, rgba(22,16,11,.55), rgba(22,16,11,0)); pointer-events: none; }
+    .sr-bar { position: absolute; left: 24px; right: 24px; bottom: 24px; z-index: 2; display: flex; align-items: flex-end; gap: 8px; }
+    .sr-thumbs { display: flex; gap: 8px; flex: 1; min-width: 0; }
+    .sr-thumb { position: relative; flex: 0 1 88px; height: 60px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .sr-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .7; outline: 1px solid rgba(250,246,240,.45); outline-offset: -1px; transition: opacity .2s ease; }
+    .sr-thumb:hover img, .sr-thumb[aria-current="true"] img { opacity: 1; }
+    .sr-thumb[aria-current="true"] img { outline: 2px solid #faf6f0; outline-offset: -2px; }
+    .sr-progress { position: absolute; left: 0; right: 0; top: -7px; height: 3px; background: rgba(250,246,240,.35); }
+    .sr-progress::after { content: ''; position: absolute; inset: 0; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+    .sr-thumb[aria-current="true"] .sr-progress::after { transform: scaleX(1); }
+    .sr-slides.is-playing .sr-thumb[aria-current="true"] .sr-progress::after { animation: sr-progress 5s linear both; }
+    .sr-slides.is-held .sr-thumb[aria-current="true"] .sr-progress::after { animation-play-state: paused; }
+    @keyframes sr-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .sr-btn { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 48px; height: 48px; margin-left: auto; border: 0; background: rgba(255,255,255,.94); color: var(--ink-primary); cursor: pointer; }
+    .sr-btn:hover { background: var(--ink-primary); color: #fff; }
+    .sr-btn:focus-visible, .sr-thumb:focus-visible { outline: 2px solid #faf6f0; outline-offset: 3px; }
+    @media (max-width: 640px) { .sr-bar { left: 12px; right: 12px; bottom: 12px; gap: 6px; } .sr-thumbs { gap: 6px; } .sr-thumb { flex: 1 1 0; height: 44px; } .sr-btn { width: 44px; height: 44px; } }
+    @media (prefers-reduced-motion: reduce) { .sr-slides .sr-slide { transition: none; } .sr-slides.is-playing .sr-thumb[aria-current="true"] .sr-progress::after { animation: none; transform: scaleX(1); } }
+    .showroom-content { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 28px; padding: 56px var(--gutter); }
+    .showroom-text { font-size: var(--text-body); line-height: 28px; color: var(--ink-primary); }
+
+    /* Why Onyx Section */
+    .why-section { padding-top: 110px; padding-bottom: 40px; }
+    .why-grid { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px 24px; }
+    .why-photo { height: 340px; margin-bottom: 24px; }
+    .why-col-title { font-size: var(--text-card-title); line-height: 36px; font-weight: 300; margin-bottom: 12px; }
+    .why-col-copy { font-size: var(--text-body); line-height: 28px; color: var(--ink-muted); max-width: 560px; }
+
+    /* Editorial / SEO Articles Section */
+    .insights-section {
+      padding-top: 110px;
+      padding-bottom: 100px;
+      border-top: 1px solid var(--rule-custom);
+    }
+
+    .insights-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 52px;
+    }
+
+    .insights-sub {
+      max-width: 420px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    .insights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .article-card {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--rule-main);
+      padding-top: 24px;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-inactive);
+      margin-bottom: 18px;
+    }
+
+    .article-photo {
+      height: 280px;
+      background-color: var(--bg-photo-fallback);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .article-photo.is-visible {
+      clip-path: inset(0 0 0 0);
+    }
+
+    .article-photo img {
+      transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .article-card:hover .article-photo img {
+      transform: scale(1.03);
+    }
+
+    .article-title {
+      font-size: 26px;
+      line-height: 30px;
+      font-weight: 300;
+      letter-spacing: -0.6px;
+      color: var(--ink-primary);
+      margin-bottom: 14px;
+    }
+
+    .article-excerpt {
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .article-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-active);
+      padding-top: 14px;
+      border-top: 1px solid var(--rule-custom);
+      transition: color 150ms ease;
+    }
+
+    .article-link:hover {
+      color: var(--ink-primary);
+    }
+
+    .article-link:hover .arrow-icon {
+      transform: translateX(4px);
+    }
+
+    .article-title a, .article-photo { color: inherit; text-decoration: none; display: block; }
+    .article-title a:hover { color: var(--accent-text); }
+    .article-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .insights-all { display: inline-flex; align-items: center; gap: 10px; font-size: 16px; line-height: 24px; color: var(--accent-text); white-space: nowrap; }
+    .insights-all:hover .arrow-icon { transform: translateX(4px); }
+    .arrow-icon { transition: transform 150ms ease; }
+    .guides-page { padding-top: 64px; padding-bottom: 100px; }
+    .guides-page h1 { margin-bottom: 12px; }
+    .guides-page .guides-sub { max-width: 640px; margin-bottom: 48px; font-size: 18px; line-height: 28px; color: var(--ink-muted); }
+    .guides-page .insights-grid { row-gap: 56px; }
+    /* FAQ Section */
+    .faq-answer a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+    .faq-todo { display: block; margin-top: 12px; padding: 8px 12px; border: 1px dashed var(--btn-border); font-size: var(--text-label); color: var(--ink-muted); }
+    .faq-section {
+      padding-top: 110px;
+      padding-bottom: 120px;
+      border-top: 1px solid var(--rule-custom);
+    }
+
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.4fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .faq-intro-text {
+      margin-top: 24px;
+      max-width: 360px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    .faq-intro .btn-arrow {
+      margin-top: 28px;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--rule-main);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--rule-custom);
+      transition: border-color 180ms ease;
+    }
+
+    .faq-item.is-open {
+      border-bottom-color: var(--rule-active);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 28px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      text-align: left;
+      font-size: 20px;
+      line-height: 26px;
+      font-weight: 300;
+      letter-spacing: -0.3px;
+      color: var(--ink-primary);
+      transition: color 150ms ease;
+    }
+
+    .faq-trigger:hover {
+      color: var(--ink-white);
+    }
+
+    .faq-plus {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      position: relative;
+      color: var(--ink-tab-active);
+    }
+
+    .faq-plus::before,
+    .faq-plus::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background-color: currentColor;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+    }
+
+    .faq-plus::after {
+      transform: rotate(90deg);
+    }
+
+    .faq-item.is-open .faq-plus::after {
+      transform: rotate(0deg);
+      opacity: 0;
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding-bottom: 28px;
+      padding-right: 40px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      min-height: 500px;
+      padding-top: 20px;
+      padding-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .footer-cols {
+      display: grid;
+      grid-template-columns: 1.5fr 0.7fr 0.7fr 0.7fr;
+      gap: 40px;
+    }
+
+    .footer-tagline {
+      font-size: 30px;
+      line-height: 31px;
+      font-weight: 300;
+      letter-spacing: -1px;
+      color: var(--ink-primary);
+    }
+
+    .footer-col-heading {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-showroom);
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-tab-inactive);
+      transition: color 150ms ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-primary);
+    }
+
+    .footer-legal {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: var(--text-label);
+      line-height: 20px;
+      color: var(--ink-legal);
+    }
+
+    /* Keyframes */
+    @keyframes drawRule { to { transform: scaleX(1); } }
+    @keyframes heroSettle { from { transform: scale(1.08); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
+
+    /* Nav collapses before it can wrap */
+    @media (max-width: 1180px) {
+      .site-header { height: auto; min-height: 72px; flex-wrap: wrap; gap: 12px 20px; padding: 24px var(--gutter); }
+      .header-rule { left: var(--gutter); right: var(--gutter); }
+      .header-left { display: contents; }
+      .wordmark { order: 1; margin-right: auto; }
+      .header-right { order: 2; }
+      .mobile-menu-toggle { display: inline-flex; align-items: center; justify-content: center; order: 3; min-height: 44px; min-width: 44px; padding: 0; }
+      .main-nav { display: none; order: 5; width: 100%; flex-direction: column; align-items: flex-start; margin-left: 0; gap: 0; }
+      .main-nav.is-open { display: flex; }
+      .main-nav a { width: 100%; line-height: 48px; border-top: 1px solid var(--rule-custom); }
+    }
+
+    @media (max-width: 1100px) {
+      .hero-headline { font-size: 60px; line-height: 64px; }
+      .hero-top, .showroom-band, .partner-statement-grid, .faq-layout { grid-template-columns: 1fr; gap: 32px; }
+      .showroom-band { gap: 0; }
+      .showroom-band .media { min-height: 440px; }
+      .stats-grid, .insights-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 760px) {
+      :root { --gutter: 20px; --text-card-title: 26px; }
+      .header-rule { left: var(--gutter); right: var(--gutter); }
+      .hero { padding-top: 32px; }
+      .hero-headline { font-size: 44px; line-height: 48px; }
+      .hero-gallery { grid-template-columns: 1fr; grid-template-rows: 340px 220px 220px; }
+      .hero-tile--main { grid-row: auto; }
+      .partner-statement { padding-top: 60px; padding-bottom: 56px; }
+      .section-headline { font-size: 38px; line-height: 42px; }
+      .stats-header { flex-direction: column; gap: 8px; }
+      .stat-cell { padding: 24px 14px; min-height: 144px; }
+      .stat-value { font-size: 38px; line-height: 40px; }
+      .why-photo { height: 280px; }
+      .showroom-band .media { min-height: 300px; }
+      .why-section { padding-top: 70px; }
+      .why-grid, .insights-grid { grid-template-columns: 1fr; gap: 44px; }
+      .insights-section, .faq-section { padding-top: 70px; padding-bottom: 70px; }
+      .insights-head { flex-direction: column; align-items: flex-start; gap: 16px; margin-bottom: 36px; }
+      .faq-trigger { padding: 22px 0; }
+      .faq-answer { padding-right: 0; }
+      .footer-cols { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+      .footer-legal { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+
+    @media (max-width: 480px) {
+      .header-right { order: 4; width: 100%; justify-content: space-between; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+      .header-rule { transform: none; }
+      .article-photo { clip-path: none; }
+    }
+
+    /* Legibility and touch targets */
+    :root { --btn-border: #7d7873; --target: 44px; }
+    .btn-arrow { border-color: var(--btn-border); font-size: 16px; }
+    .btn-arrow:hover { border-color: var(--ink-primary); }
+    .btn-primary { border-color: var(--accent-text); }
+    .btn-primary:hover { border-color: var(--accent-hover); }
+    .btn-header-partner { font-size: 16px; }
+    .wordmark, .sign-in-link { display: inline-flex; align-items: center; min-height: var(--target); }
+    .main-nav a { line-height: var(--target); }
+    .footer-links { gap: 0; }
+    .footer-links a { display: inline-flex; align-items: center; min-height: var(--target); min-width: var(--target); }
+    .stat-label, .ethos-label, .stats-kicker, .stats-note { font-size: 16px; line-height: 22px; }
+
+    .why-section { padding-bottom: 100px; }
+
+    /* Closing paths */
+    .paths { background: var(--bg-closing); padding: 100px 0; }
+    .paths-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+    .path-card { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding: 40px; background: var(--bg-raised); border-top: 4px solid var(--accent); scroll-margin-top: 24px; }
+    .path-card p { flex-grow: 1; }
+    @media (max-width: 760px) {
+      .paths { padding: 64px 0; }
+      .paths-grid { grid-template-columns: 1fr; }
+      .path-card { padding: 28px 22px; }
+    }
+
+    /* Headings */
+    :root { --font-display: 'Archivo', var(--font-sans); }
+    .hero-headline, .section-headline, .card-title, .why-col-title, .article-title, .footer-tagline, .hero-tile-label {
+      font-family: var(--font-display); font-weight: 600; font-stretch: 112%; letter-spacing: -0.015em;
+    }
+    .hero-headline { font-size: 64px; line-height: 72px; }
+    .section-headline { font-size: 46px; line-height: 54px; }
+    .card-title, .why-col-title { font-size: 28px; line-height: 36px; }
+    .article-title { font-size: 24px; line-height: 32px; }
+    @media (max-width: 1100px) { .hero-headline { font-size: 52px; line-height: 60px; } }
+    @media (max-width: 760px) {
+      .hero-headline { font-size: 36px; line-height: 44px; }
+      .section-headline { font-size: 30px; line-height: 38px; }
+      .card-title, .why-col-title { font-size: 24px; line-height: 32px; }
+    }
+
+    /* Light theme: darker orange for small text, which needs more contrast */
+    :root { --accent-text: #9c3e0d; color-scheme: light; }
+    .photo-needed strong, .ethos-index { color: var(--accent-text); }
+    .btn-arrow:active { background-color: var(--bg-raised); }
+    .btn-primary:active { background-color: var(--accent-text); }
+    :focus-visible { outline-color: var(--accent-text); }
+    .path-card { background: var(--bg-page); }
+
+    /* Landing stage */
+    :root { --on-photo: #faf6f0; --scrim: 22, 16, 11; --louver: #231c16; --slide-time: 6s; }
+    .stage-view { position: relative; height: clamp(520px, calc(100svh - 215px), 780px); overflow: hidden; background: var(--louver); }
+    .scenes, .scene, .louvers { position: absolute; inset: 0; }
+    .scene { opacity: 0; transition: opacity 1100ms ease; }
+    .scene.is-active { opacity: 1; }
+    .scene img { transform: scale(1.01); }
+    .scene.is-active img { animation: drift 9s ease-out both; }
+    .scene::after { content: ''; position: absolute; inset: 0; z-index: 1;
+      background: linear-gradient(to top, rgba(var(--scrim), .88) 0%, rgba(var(--scrim), .45) 38%, rgba(var(--scrim), 0) 70%),
+                  linear-gradient(to right, rgba(var(--scrim), .45), rgba(var(--scrim), 0) 65%); }
+    /* Daylight photo: shade only the corner behind the text so the pool stays bright */
+    .scene--daylight::after { background: radial-gradient(120% 105% at 0% 100%, rgba(var(--scrim), .94) 0%, rgba(var(--scrim), .82) 38%, rgba(var(--scrim), .4) 58%, rgba(var(--scrim), 0) 76%); }
+    @media (max-width: 760px) {
+      .scene--daylight::after { background: linear-gradient(to top, rgba(var(--scrim), .94) 0%, rgba(var(--scrim), .76) 46%, rgba(var(--scrim), .3) 64%, rgba(var(--scrim), 0) 80%); }
+    }
+    .stage-standin { top: 16px; left: 16px; right: auto; }
+
+    .louvers { display: grid; grid-template-rows: repeat(9, 1fr); z-index: 2; pointer-events: none; }
+    .louvers span { background: var(--louver); transform-origin: top; animation: openLouver 900ms cubic-bezier(.65, 0, .25, 1) calc(150ms + var(--i) * 70ms) both; }
+
+    .stage-copy { position: absolute; left: 0; right: 0; bottom: 48px; z-index: 3; color: var(--on-photo); }
+    .stage-proof { font-size: 18px; line-height: 28px; margin-bottom: 16px; animation: lift 800ms ease 900ms both; }
+    .stage-title { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; letter-spacing: -0.015em; font-size: 72px; line-height: 80px; max-width: 900px; }
+    .stage-title em { font-style: normal; color: var(--accent); }
+    .rise { display: block; text-wrap: balance; animation: lift 900ms cubic-bezier(.22, 1, .36, 1) 650ms both; }
+    .rise-2 { animation-delay: 800ms; }
+    .stage-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; animation: lift 800ms ease 1100ms both; }
+    .btn-on-photo { color: var(--on-photo); border-color: var(--on-photo); background: rgba(var(--scrim), .35); }
+    .btn-on-photo .arrow-icon { color: var(--on-photo); }
+    .btn-on-photo:hover, .btn-on-photo:active { background: rgba(var(--scrim), .75); border-color: var(--on-photo); }
+    .stage :focus-visible { outline-color: var(--accent); }
+
+    .motion-toggle { position: absolute; top: 16px; right: 16px; z-index: 4; min-height: var(--target); padding: 0 16px; color: var(--on-photo); background: rgba(var(--scrim), .7); font-size: 16px; }
+    .motion-toggle[hidden] { display: none; }
+
+    .picks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-top: 16px; padding-bottom: 8px; }
+    .pick { position: relative; display: flex; align-items: center; gap: 18px; padding: 16px 0 8px; text-align: left; border-top: 3px solid var(--rule-main); font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 20px; line-height: 26px; color: var(--ink-muted); }
+    .pick img { width: 96px; height: 64px; flex-shrink: 0; opacity: .75; transition: opacity 300ms ease; }
+    .pick:hover img, .pick.is-active img { opacity: 1; }
+    .pick.is-active { color: var(--ink-primary); }
+    .pick-progress { position: absolute; top: -3px; left: 0; height: 3px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+    .pick.is-active .pick-progress { transform: scaleX(1); }
+    .stage.is-playing .pick.is-active .pick-progress { animation: progress var(--slide-time) linear both; }
+
+    @keyframes openLouver { from { transform: scaleY(1.02); } to { transform: scaleY(0); } }
+    @keyframes drift { from { transform: scale(1.1); } to { transform: scale(1.01); } }
+    @keyframes lift { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+    @keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+    @media (max-width: 1100px) { .stage-title { font-size: 56px; line-height: 64px; } }
+    @media (max-width: 760px) {
+      .stage-view { height: clamp(460px, calc(100svh - 285px), 640px); }
+      .stage-copy { bottom: 24px; }
+      .stage-proof { font-size: 16px; line-height: 24px; }
+      .stage-title { font-size: 36px; line-height: 44px; }
+      .picks { gap: 8px; }
+      .pick { flex-direction: column; align-items: flex-start; gap: 8px; font-size: 14px; line-height: 20px; }
+      .pick img { width: 100%; height: 56px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .louvers { display: none; }
+      .scene img, .rise, .stage-proof, .stage-actions { animation: none !important; }
+    }
+
+    /* Logo: the file has a white background, so multiply blends it into the page */
+    .wordmark img, .footer-logo img { height: auto; object-fit: contain; mix-blend-mode: multiply; }
+    .wordmark img { width: 140px; }
+    .footer-logo { display: flex; justify-content: center; margin-top: 72px; }
+    .footer-logo img { width: 280px; max-width: 100%; }
+    @media (max-width: 760px) { .wordmark img { width: 120px; } .footer-logo { margin-top: 48px; } .footer-logo img { width: 220px; } }
+
+    /* Seven nav links need tighter spacing to stay on one row */
+    .main-nav { margin-left: 28px; gap: 20px; white-space: nowrap; }
+    @media (max-width: 1180px) { .main-nav { margin-left: 0; gap: 0; } }
+
+    /* Product line sections */
+    .line-section { padding: 100px 0; scroll-margin-top: 0; }
+    .line-section--raised { background: var(--bg-raised); }
+    section.line-section[id] { scroll-margin-top: 0; }
+    .line-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .pick-label { display: inline-flex; align-items: center; gap: 8px; }
+    .pick-arrow { width: 18px; height: 18px; flex-shrink: 0; color: var(--accent-text); }
+    .pick:hover { color: var(--ink-primary); border-top-color: var(--ink-primary); }
+
+    @media (max-width: 760px) {
+      .pick-arrow { width: 14px; height: 14px; }
+      .pick-label { gap: 4px; }
+    }
+
+    /* Product sections: photo explorer, feature tiles, spec strip */
+    .line-section--compact { padding: 64px 0; }
+    .explorer { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; }
+    .explorer-side { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; gap: 12px; }
+    .material-tabs { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+    .material-tab { display: grid; grid-template-columns: 76px 1fr; align-items: center; gap: 16px; min-height: 66px; padding: 6px 16px 6px 6px; text-align: left; border: 1px solid var(--rule-main); }
+    .material-tab img { width: 76px; height: 52px; }
+    .material-tab:hover { border-color: var(--ink-primary); }
+    .material-tab[aria-selected="true"] { background: var(--bg-raised); border-color: var(--ink-primary); box-shadow: inset 4px 0 0 var(--accent); }
+    .material-name { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 18px; line-height: 24px; }
+    .material-panel { grid-column: 1; grid-row: 1; display: flex; flex-direction: column; background: var(--bg-raised); }
+    .material-panel[hidden] { display: none; }
+    .material-panel .media { flex: 1; min-height: 400px; }
+    .material-panel .media img { position: absolute; inset: 0; }
+    .material-caption { padding: 16px 20px; min-height: 120px; }
+    .material-caption h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 28px; margin-bottom: 4px; }
+    .material-caption p { font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .material-caption strong { color: var(--ink-primary); white-space: nowrap; }
+    .feature-tiles { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 32px; background: var(--rule-main); border: 1px solid var(--rule-main); }
+    .feature-tiles li { background: var(--bg-page); padding: 16px 20px; font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .feature-tiles strong { display: block; color: var(--ink-primary); }
+    .feature-tiles--two { grid-template-columns: 1fr 1fr; }
+    .spec-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; margin-top: 32px; }
+    .spec-strip dl { display: flex; flex-wrap: wrap; gap: 16px 40px; }
+    .spec-strip dt { font-size: 16px; line-height: 22px; color: var(--ink-muted); margin-bottom: 4px; }
+    .spec-strip dd { font-size: var(--text-body); line-height: 26px; }
+    .spec-strip .line-actions { margin-top: 0; }
+    /* Primary button and its one-line explanation stay together as one column */
+    .line-actions { align-items: flex-start; }
+    .action-lead { display: flex; flex-direction: column; gap: 8px; }
+    .action-lead .btn-arrow { justify-content: center; }
+    .action-note { font-size: var(--text-label); line-height: 20px; color: var(--ink-muted); text-align: center; }
+
+    @media (max-width: 1100px) {
+      .explorer { grid-template-columns: 1fr; gap: 16px; }
+      .explorer-side, .material-panel { grid-column: 1; grid-row: auto; }
+      .material-tabs { display: grid; grid-template-columns: repeat(5, 1fr); }
+      .material-tab { display: flex; flex-direction: column; justify-content: flex-start; gap: 6px; padding: 6px; text-align: center; }
+      .material-tab img { width: 100%; height: 56px; }
+      .material-tab[aria-selected="true"] { box-shadow: inset 0 -4px 0 var(--accent); }
+      .material-name { font-size: 16px; line-height: 20px; }
+      .material-panel .media { flex: none; height: 360px; min-height: 0; }
+    }
+    @media (max-width: 760px) {
+      .line-section--compact { padding: 48px 0; }
+      .material-tabs { grid-template-columns: repeat(3, 1fr); }
+      .material-name { font-size: 14px; line-height: 18px; }
+      .material-panel .media { height: 210px; }
+      .material-caption { padding: 14px 16px; min-height: 0; }
+      .material-caption p { font-size: 16px; line-height: 24px; }
+      .feature-tiles { grid-template-columns: 1fr 1fr; margin-top: 24px; }
+      .feature-tiles li { padding: 12px; font-size: 16px; line-height: 22px; }
+      .spec-strip { margin-top: 24px; gap: 20px; }
+      .spec-strip dl { flex-direction: column; gap: 12px; }
+      .spec-strip .line-actions, .spec-strip .action-lead, .spec-strip .btn-arrow { width: 100%; }
+      .spec-strip .btn-arrow { justify-content: center; }
+    }
+
+    /* Shade sections */
+    .not-listed { display: inline-block; border: 1px dashed var(--accent-text); padding: 0 10px; font-size: 16px; color: var(--ink-muted); }
+    .line-section--raised .material-panel, .line-section--raised .material-tab[aria-selected="true"] { background: var(--bg-page); }
+    .explorer--six .material-tab { grid-template-columns: 76px 1fr; min-height: 58px; padding-top: 4px; padding-bottom: 4px; }
+    .explorer--six .material-tab img { height: 48px; }
+    .showcase { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto 1fr; gap: 20px 40px; }
+    .showcase-head { grid-column: 2; display: flex; flex-direction: column; gap: 12px; }
+    .gallery { grid-column: 1; grid-row: 1 / span 2; display: flex; flex-direction: column; gap: 8px; }
+    .gallery .material-panel .media { flex: none; height: 440px; min-height: 0; }
+    .gallery-tabs.material-tabs { display: grid; grid-template-columns: repeat(5, 1fr); margin-top: 0; }
+    .gallery-tabs .material-tab { display: block; min-height: 0; padding: 4px; }
+    .gallery-tabs .material-tab img { width: 100%; height: 68px; }
+    .gallery-tabs .material-tab[aria-selected="true"] { box-shadow: inset 0 0 0 3px var(--accent); }
+    .showcase-details { grid-column: 2; }
+    .showcase-details .feature-tiles { grid-template-columns: 1fr 1fr; margin-top: 0; }
+    .showcase-details .feature-tiles li { padding: 14px 16px; }
+    .showcase-details .spec-strip { margin-top: 20px; gap: 20px; }
+
+    @media (max-width: 1100px) {
+      .explorer--six .material-tabs { grid-template-columns: repeat(6, 1fr); }
+      .explorer--six .material-tab { display: flex; }
+      .showcase { grid-template-columns: 1fr; grid-template-rows: none; }
+      .showcase-head, .gallery, .showcase-details { grid-column: 1; grid-row: auto; }
+      .gallery .material-panel .media { height: 360px; }
+    }
+    @media (max-width: 760px) {
+      .explorer--six .material-tabs { grid-template-columns: repeat(3, 1fr); }
+      .gallery .material-panel .media { height: 220px; }
+      .gallery-tabs .material-tab img { height: 44px; }
+    }
+    /* Longer style names need two columns on very narrow phones */
+    @media (max-width: 360px) { .explorer--six .material-tabs { grid-template-columns: repeat(2, 1fr); } }
+
+    /* Shutter tiles and spec strip */
+    .feature-tiles .not-listed { margin-top: 4px; }
+
+    /* Product options */
+    .options-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1px; margin-top: 32px; background: var(--rule-main); border: 1px solid var(--rule-main); }
+    .option-card { background: var(--bg-page); padding: 16px 20px; }
+    .option-card h3 { font-size: var(--text-body); line-height: 26px; }
+    .option-card p { font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .swatches { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 10px; }
+    .swatches--two { grid-template-columns: repeat(2, 1fr); }
+    .swatches img, .swatch-missing { width: 100%; height: 120px; margin-bottom: 8px; }
+    .swatch-missing { display: flex; align-items: center; justify-content: center; text-align: center; border: 2px dashed var(--rule-main); font-size: 16px; }
+    .swatches li { font-size: 16px; line-height: 22px; color: var(--ink-muted); }
+    .showcase-details .feature-tiles .tile-last { grid-column: span 2; }
+    @media (max-width: 1100px) { .options-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 760px) {
+      .options-grid { margin-top: 24px; }
+      .option-card { padding: 14px 12px; }
+      .option-card p { font-size: 16px; line-height: 24px; }
+      .swatches { grid-template-columns: repeat(2, 1fr); }
+      .swatches img, .swatch-missing { height: 100px; }
+      .feature-tiles .tile-last { grid-column: span 2; }
+    }
+
+    /* Four shutter materials fill the row evenly on smaller screens */
+    @media (max-width: 1100px) { .explorer:not(.explorer--six) .material-tabs { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 760px) { .explorer:not(.explorer--six) .material-tabs { grid-template-columns: repeat(2, 1fr); } }
+
+    /* USA made chip, to the right of the name; it wraps below only where a tile is too narrow */
+    .material-label, .caption-title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+    .chip { display: inline-block; border: 1px solid var(--btn-border); border-radius: 0; padding: 0 8px; font-family: var(--font-sans); font-size: var(--text-label); font-weight: 400; line-height: 20px; color: var(--ink-muted); white-space: nowrap; }
+    .caption-title { margin-bottom: 4px; }
+    .caption-title h3 { margin-bottom: 0; }
+    @media (max-width: 1100px) { .material-label { justify-content: center; } }
+
+    /* Sticky header: stays at the top and gets shorter once the page is scrolled */
+    html { scroll-padding-top: 72px; }
+    .site-header { position: sticky; top: 0; z-index: 50; background: var(--bg-page); transition: padding 180ms ease; }
+    .wordmark img { transition: width 180ms ease; }
+    .site-header.is-scrolled { padding-top: 12px; padding-bottom: 12px; }
+    .site-header.is-scrolled .wordmark img { width: 112px; }
+    .site-header.is-scrolled .header-rule { left: 0; right: 0; }
+    .main-nav .nav-sign-in, .main-nav .nav-find { display: none; }
+    .btn-header-find { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; margin-right: -12px; border: 1px solid var(--btn-border); font-size: 16px; line-height: 20px; color: var(--ink-primary); white-space: nowrap; transition: border-color 150ms ease; }
+    .btn-header-find:hover { border-color: var(--ink-primary); }
+    @media (max-width: 1180px) {
+      html { scroll-padding-top: 128px; }
+      .site-header.is-scrolled { padding-top: 10px; padding-bottom: 10px; }
+      .main-nav.is-open { max-height: calc(100vh - 140px); overflow-y: auto; }
+    }
+    @media (min-width: 761px) and (max-width: 1180px) { html { scroll-padding-top: 72px; } }
+    /* Phones: Sign In lives in the menu so both buttons fit. While scrolled, Find a Dealer joins it. */
+    @media (max-width: 480px) {
+      html { scroll-padding-top: 72px; }
+      .site-header.is-scrolled { column-gap: 10px; }
+      .site-header.is-scrolled .wordmark img { width: 92px; }
+      .site-header.is-scrolled .header-right { order: 2; width: auto; }
+      .sign-in-link { display: none; }
+      .main-nav .nav-sign-in { display: block; }
+      .header-right { justify-content: flex-start; }
+      .btn-header-find { margin-right: -12px; }
+      .site-header .btn-header-find, .site-header .btn-header-partner { flex: 1; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
+      .site-header.is-scrolled .btn-header-find { display: none; }
+      .site-header.is-scrolled .btn-header-partner { flex: none; }
+      .site-header.is-scrolled .main-nav .nav-find { display: block; }
+    }
+    @media (max-width: 359px) { html { scroll-padding-top: 128px; } }
+    @media (prefers-reduced-motion: reduce) { .site-header, .wordmark img { transition: none; } }
+    /* Stacked on phones, the primary button still comes first */
+    @media (max-width: 760px) { .spec-strip .action-lead { order: -1; } }
+    @media (max-width: 480px) { .stage-actions .btn-primary { order: -1; } }
+    @media (min-width: 360px) and (max-width: 380px) {
+      .site-header.is-scrolled { column-gap: 8px; }
+      .site-header.is-scrolled .wordmark img { width: 80px; }
+    }
+
+    /* Dealer highlights: centered headline over three equal columns */
+    .why-strip { background: var(--bg-raised); color: var(--ink-primary); padding: 56px 0; text-align: center; }
+    .why-strip .section-headline { font-size: 34px; line-height: 42px; }
+    .why-strip ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 32px; }
+    .why-strip li { display: flex; flex-direction: column; align-items: center; }
+    .why-strip h3 { margin-top: 14px; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 19px; line-height: 26px; }
+    .why-strip p { margin-top: 2px; font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+    .why-strip .why-icon { width: 36px; height: 36px; color: var(--accent-text); }
+    .why-icon { width: 40px; height: 40px; flex-shrink: 0; color: var(--accent); }
+
+    /* Why Dealers Choose Onyx: photo beside an even two-by-two grid */
+    .why-dealers { background: var(--ink-primary); color: var(--bg-page); padding: 100px 0; }
+    section.why-dealers[id] { scroll-margin-top: 0; }
+    .why-split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: stretch; }
+    .why-photo-large { position: relative; min-height: 420px; }
+    .why-photo-large img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% center; }
+    .why-dealers .section-headline { color: var(--bg-page); }
+    .why-lead { margin-top: 16px; font-size: var(--text-body); line-height: 28px; color: var(--rule-custom); }
+    .why-grid-four { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 36px 32px; margin: 40px 0; }
+    .why-grid-four h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 28px; margin: 14px 0 4px; }
+    .why-grid-four p { font-size: var(--text-body); line-height: 28px; color: var(--rule-custom); }
+    .why-dealers .action-lead { width: max-content; max-width: 100%; }
+    .why-dealers .action-note { color: var(--rule-custom); }
+    .why-dealers .btn-primary { background: var(--bg-page); border-color: var(--bg-page); color: var(--ink-primary); }
+    .why-dealers .btn-primary:hover { background: var(--rule-custom); border-color: var(--rule-custom); }
+    .why-dealers .btn-primary .arrow-icon { color: var(--ink-primary); }
+    @media (max-width: 1100px) {
+      .why-split { grid-template-columns: 1fr; gap: 40px; }
+      .why-photo-large { min-height: 320px; }
+    }
+    @media (max-width: 760px) { .why-strip ul { grid-template-columns: 1fr; margin-top: 32px; } }
+    @media (max-width: 760px) {
+      .why-strip { padding: 44px 0; }
+      .why-strip .section-headline { font-size: 28px; line-height: 34px; }
+      .why-strip h3 { margin-top: 10px; font-size: 18px; line-height: 24px; }
+      .why-strip .why-icon { width: 32px; height: 32px; }
+    }
+    @media (max-width: 760px) {
+      .why-dealers { padding: 64px 0; }
+      .why-photo-large { min-height: 220px; }
+      .why-grid-four { gap: 28px 16px; }
+      .why-grid-four h3 { font-size: 18px; line-height: 24px; }
+      .why-grid-four p { font-size: 16px; line-height: 24px; }
+      .why-dealers .action-lead { width: 100%; }
+    }
+    /* Showroom and factory highlights */
+    .showroom-list { list-style: none; width: 100%; max-width: 520px; }
+    .showroom-list li { padding: 14px 0; border-top: 1px solid var(--rule-main); }
+    .showroom-list li:last-child { border-bottom: 1px solid var(--rule-main); }
+    .showroom-list h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 19px; line-height: 26px; }
+    .showroom-list p { font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+
+    /* Open product layout: dividers and space instead of boxes */
+    .material-tabs { gap: 0; }
+    .material-tab { border: 0; border-bottom: 1px solid var(--rule-main); padding-left: 12px; }
+    .material-tab:hover { background: var(--bg-raised); }
+    .material-tab[aria-selected="true"], .line-section--raised .material-tab[aria-selected="true"] { background: transparent; }
+    .material-tab .material-name { color: var(--ink-muted); }
+    .material-tab[aria-selected="true"] .material-name { color: var(--ink-primary); }
+    .material-panel, .line-section--raised .material-panel { background: transparent; }
+    .material-caption { padding-left: 0; padding-right: 0; }
+    .gallery-tabs .material-tab { border-bottom: 0; padding: 4px; }
+    @media (max-width: 760px) {
+      .material-tab { padding-left: 6px; }
+      .material-caption { padding: 14px 0 0; }
+    }
+
+    /* Grouped specs inside the original box */
+    .spec-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 32px; background: var(--rule-main); border: 1px solid var(--rule-main); }
+    .spec-group { background: var(--bg-page); }
+    .spec-group h4 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 28px; padding: 16px 20px; border-bottom: 1px solid var(--rule-main); }
+    .spec-group ul { list-style: none; }
+    .spec-group li { padding: 16px 20px; font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .spec-group li + li { border-top: 1px solid var(--rule-main); }
+    .spec-group strong { display: block; color: var(--ink-primary); }
+    .spec-group .not-listed { margin-top: 4px; }
+    @media (max-width: 760px) {
+      .spec-groups { grid-template-columns: 1fr; margin-top: 24px; }
+      .spec-group h4, .spec-group li { padding: 12px; }
+      .spec-group li { font-size: 16px; line-height: 22px; }
+    }
+  
+    /* Smaller text inside the spec boxes */
+    .spec-group h4 { font-size: 18px; line-height: 24px; padding: 12px 16px; }
+    .spec-group li, .feature-tiles li, .showcase-details .feature-tiles li { font-size: 16px; line-height: 22px; padding: 12px 16px; }
+    @media (max-width: 760px) {
+      .spec-group h4, .spec-group li, .feature-tiles li, .showcase-details .feature-tiles li { padding: 12px; }
+    }
+  
+    /* Floating dividers; the material list fills the height of the photo and caption */
+    .explorer .material-tab { position: relative; border: 0; }
+    @media (min-width: 1101px) {
+      .explorer .material-tabs { flex: 1; }
+      .explorer .material-tab { flex: 1 1 0; grid-template-columns: 112px 1fr; grid-template-rows: minmax(0, 1fr); align-items: stretch; padding-top: 8px; padding-bottom: 8px; }
+      .explorer .material-tab img { width: 112px; height: 100%; min-height: 0; object-fit: cover; }
+      .explorer .material-tab > span { align-self: center; }
+      .explorer .material-tab:first-child { padding-top: 0; }
+      .explorer .material-tab:last-child { padding-bottom: 0; }
+      .explorer .material-tab:not(:last-child)::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 1px; background: var(--rule-custom); }
+      /* fixed panel height: the photo takes up the slack when a caption is only one line */
+      .explorer .material-panel { height: 504px; }
+      .explorer .material-panel[hidden] { display: none; }
+      .explorer .material-panel .media { min-height: 0; }
+      .explorer .material-caption { padding-bottom: 0; min-height: 0; }
+    }
+  
+    /* One shared frame: the selected material connects straight to its photo */
+    @media (min-width: 1101px) {
+      .explorer { gap: 0; background: var(--bg-page); border: 1px solid var(--rule-main); }
+      .explorer .explorer-side { padding-top: 28px; }
+      .explorer .explorer-side > .section-headline, .explorer .explorer-side > .lead-text { padding: 0 32px; }
+      .explorer .explorer-side > .line-more { margin-left: 32px; }
+      .explorer .material-panel, .line-section--raised .explorer .material-panel { height: 524px; }
+      .explorer .material-caption { padding: 16px 24px 20px; }
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child { padding: 8px 32px 8px 24px; }
+      .explorer .material-tab[aria-selected="true"], .line-section--raised .explorer .material-tab[aria-selected="true"] { background: var(--bg-raised); }
+      .explorer .material-tab:not(:last-child)::after { left: 24px; right: 32px; }
+      .explorer .material-tab[aria-selected="true"]::after { display: none; }
+    }
+  
+    /* The list carries the name and description; only the selected row shows its description */
+    .tab-text, .tab-name { display: block; }
+    .tab-desc { display: none; }
+    @media (min-width: 1101px) {
+      .explorer .material-panel, .line-section--raised .explorer .material-panel { height: 560px; }
+      .explorer .material-caption { display: none; }
+      .explorer .material-tab[aria-selected="true"] { flex: 0 0 auto; padding-top: 14px; padding-bottom: 14px; }
+      .explorer .material-tab[aria-selected="true"] img { height: 80px; align-self: center; }
+      .explorer .material-tab[aria-selected="true"] .tab-desc { display: block; margin-top: 4px; font-size: 16px; line-height: 22px; color: var(--ink-muted); }
+    }
+    @media (max-width: 1100px) { .tab-name .material-label { justify-content: center; } }
+  
+    /* Text-only material list beside the photo; the phone and tablet picker keeps its pictures */
+    @media (min-width: 1101px) {
+      .explorer .material-tab img, .explorer .material-tab[aria-selected="true"] img { display: none; }
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child { grid-template-columns: 1fr; padding-left: 32px; }
+      .explorer .material-tab:not(:last-child)::after { left: 32px; }
+    }
+  
+    /* Rows keep one height whether or not they are selected, so nothing moves while switching */
+    @media (min-width: 1101px) {
+      .explorer .material-panel, .line-section--raised .explorer .material-panel { height: auto; min-height: 560px; }
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { flex: 1 1 0; min-height: 96px; padding-top: 12px; padding-bottom: 12px; }
+      /* every description holds its space; only the selected one is visible */
+      .explorer .material-tab .tab-desc { display: block; visibility: hidden; margin-top: 4px; font-size: 16px; line-height: 22px; color: var(--ink-muted); }
+      .explorer .material-tab[aria-selected="true"] .tab-desc { visibility: visible; }
+    }
+    @media (min-width: 1101px) and (max-width: 1279px) {
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { min-height: 118px; }
+    }
+  
+    /* Shaded header row for the spec table */
+    .spec-group h4 { background: var(--bg-photo-fallback); }
+  
+    /* Selected material: soft fill, orange bar and a dark name. The others have a lighter name. */
+    :root { --ink-unselected: #736d68; }
+    .explorer .material-tab .material-name { color: var(--ink-unselected); }
+    .explorer .material-tab[aria-selected="true"] .material-name,
+    .explorer .material-tab:hover .material-name { color: var(--ink-primary); }
+    .explorer .material-tab[aria-selected="false"]:hover { background: transparent; }
+    @media (min-width: 1101px) {
+      /* top-align the text so names stay put while switching */
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { align-content: start; grid-template-rows: auto; padding-top: 16px; padding-bottom: 8px; }
+      .explorer .material-tab .tab-text { align-self: start; }
+      .explorer .material-tab:has(+ .material-tab[aria-selected="true"])::after { display: none; }
+    }
+  
+    /* Option: brand orange fill for the selected material. Dark text keeps it readable. */
+    .explorer .material-tab[aria-selected="true"], .line-section--raised .explorer .material-tab[aria-selected="true"] { background: var(--accent); }
+    .explorer .material-tab[aria-selected="true"] .material-name,
+    .explorer .material-tab[aria-selected="true"] .tab-desc { color: var(--ink-dark); }
+    .explorer .material-tab[aria-selected="true"] .chip { color: var(--ink-dark); border-color: var(--ink-dark); }
+  
+    /* Name sits in the middle of its row; once selected, name and description are centered together */
+    @media (min-width: 1101px) {
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { align-content: center; padding-top: 12px; padding-bottom: 12px; }
+      .explorer .material-tab .tab-desc { display: none; }
+      .explorer .material-tab[aria-selected="true"] .tab-desc { display: block; }
+    }
+  
+    /* Pale orange fill for the selected material */
+    :root { --accent-pale: #fdebe0; }
+    .explorer .material-tab[aria-selected="true"], .line-section--raised .explorer .material-tab[aria-selected="true"] { background: var(--accent-pale); }
+    .line-more { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; width: fit-content; min-height: 44px; margin-top: 4px; font-size: var(--text-body); color: var(--accent-text); text-decoration: underline; text-underline-offset: 4px; }
+    .line-more:hover { color: var(--accent-hover); }
+    .line-more .arrow-icon { width: 20px; height: 20px; flex: none; }
+    .showcase-head .line-more { display: flex; }
+    .spec-strip .line-actions { flex-direction: row; align-items: center; gap: 12px 24px; }
+    .spec-strip .line-actions .line-all { width: auto; justify-content: center; }
+    .line-secondary { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+    .line-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 16px; color: var(--ink-primary); text-decoration: underline; text-underline-offset: 4px; }
+    .line-link:hover { color: var(--accent-text); }
+    .line-link .arrow-icon { width: 18px; height: 18px; flex: none; }
+    @media (max-width: 760px) {
+      .spec-strip .line-actions { flex-direction: column; align-items: stretch; }
+      .spec-strip .line-actions .line-all { width: 100%; }
+      .line-secondary { justify-content: center; }
+    }
+    .spec-strip .line-actions .btn-arrow { width: auto; justify-content: center; }
+    @media (max-width: 760px) { .spec-strip .line-actions .btn-arrow { width: 100%; } }
+    /* Hero with the product cards on the photo. Normal flow (not absolute) so text and cards can never overlap */
+    .stage-view { --stage-h: clamp(600px, calc(100svh - 100px), 920px); height: auto; min-height: var(--stage-h); display: flex; flex-direction: column; }
+    .stage-copy { position: relative; bottom: auto; width: 100%; margin-top: calc(var(--stage-h) * 0.3); }
+    .picks { position: relative; z-index: 3; width: 100%; margin-top: auto; padding-top: 40px; padding-bottom: 24px; }
+    .scene::after, .scene--daylight::after {
+      background: linear-gradient(to top, rgba(var(--scrim), .94) 0%, rgba(var(--scrim), .78) 18%, rgba(var(--scrim), 0) 42%),
+                  linear-gradient(to right, rgba(var(--scrim), .82) 0%, rgba(var(--scrim), .66) 36%, rgba(var(--scrim), .25) 60%, rgba(var(--scrim), 0) 78%); }
+    .scene--daylight::after {
+      background: linear-gradient(to top, rgba(var(--scrim), .9) 0%, rgba(var(--scrim), .68) 15%, rgba(var(--scrim), 0) 33%),
+                  linear-gradient(to right, rgba(var(--scrim), .8) 0%, rgba(var(--scrim), .64) 36%, rgba(var(--scrim), .18) 56%, rgba(var(--scrim), 0) 66%); }
+    .pick, .pick.is-active, .pick:hover { color: var(--on-photo); }
+    .pick { border-top-color: rgba(250, 246, 240, .4); }
+    .pick:hover { border-top-color: var(--on-photo); }
+    .pick img { opacity: .8; }
+    .pick:hover img, .pick.is-active img { opacity: 1; }
+    .pick .pick-arrow { color: var(--accent); }
+    @media (max-width: 760px) {
+      .stage-view { --stage-h: clamp(560px, calc(100svh - 148px), 760px); }
+      .stage-copy { bottom: auto; }
+      .picks { padding-top: 32px; padding-bottom: 16px; }
+      .scene::after, .scene--daylight::after {
+        background: linear-gradient(to top, rgba(var(--scrim), .94) 0%, rgba(var(--scrim), .76) 26%, rgba(var(--scrim), .5) 62%, rgba(var(--scrim), .1) 100%); }
+    }
+    @media (max-width: 760px) { .spec-strip .line-actions .line-all { order: -1; } }
+    .line-head { display: flex; flex-direction: column; gap: 12px; color: inherit; text-decoration: none; }
+    .line-head:hover .section-headline { color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+    .line-head:focus-visible { outline-offset: -3px; }
+    @media (min-width: 1101px) {
+      .explorer .explorer-side > .line-head { padding: 0 32px 8px; }
+      .explorer .explorer-side { padding-top: 28px; }
+    }
+    /* Each column's rows share its full height, so shorter columns leave no empty space */
+    @media (min-width: 761px) {
+      .spec-groups .spec-group, .spec-groups .spec-group ul { display: flex; flex-direction: column; }
+      .spec-groups .spec-group ul, .spec-groups .spec-group li { flex: 1 0 auto; }
+      .spec-groups .spec-group li { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+    }
+    /* All three columns share Style's four row tracks (subgrid), so their dividers always line up.
+       Sill Plates takes the last two rows, and each Operation row takes two */
+    @media (min-width: 761px) {
+      .spec-groups { grid-template-rows: auto repeat(4, auto); row-gap: 0; }
+      .spec-groups .spec-group { grid-row: 1 / span 5; display: grid; grid-template-rows: subgrid; }
+      .spec-groups .spec-group ul { grid-row: 2 / span 4; display: grid; grid-template-rows: subgrid; }
+      .spec-groups .spec-group:nth-child(2) li:last-child, .spec-groups .spec-group:nth-child(3) li { grid-row: span 2; }
+    }
+    /* Outdoor shades: same frame as the other lines, but its rows keep their photo thumbnails */
+    @media (min-width: 1101px) {
+    }
+    @media (min-width: 761px) and (max-width: 1100px) { .explorer.explorer--photos .material-tabs { grid-template-columns: repeat(5, 1fr); } }
+      /* Spec tiles stack on tablet and mobile */
+    @media (max-width: 1100px) {
+      .feature-tiles, .feature-tiles--two, .showcase-details .feature-tiles { grid-template-columns: 1fr; }
+      .feature-tiles .tile-last, .showcase-details .feature-tiles .tile-last { grid-column: auto; }
+    }
+    /* Phone menu: Sign In and Find a Dealer are actions, so they read differently from page links */
+    @media (max-width: 480px) {
+      .main-nav .nav-sign-in, .main-nav .nav-find { color: var(--accent-text); font-weight: 500; }
+      .site-header:not(.is-scrolled) .main-nav .nav-sign-in,
+      .site-header.is-scrolled .main-nav .nav-find { margin-top: 12px; border-top: 2px solid var(--ink-primary); }
+    }
+
+    /* Price calculator */
+    .tw-calc { background: var(--bg-raised); }
+    .tw-calc .container { padding-top: 72px; padding-bottom: 72px; }
+    .tw-calc-head p { margin-top: 6px; font-size: 17px; line-height: 28px; color: var(--ink-muted); }
+    .tw-calc-box { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); margin-top: 32px; background: #fff; border: 1px solid var(--rule-main); }
+    .tw-calc-form { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 20px 16px; align-items: end; padding: 32px; }
+    .tw-calc-form label { display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 500; }
+    .tw-calc-form .tw-calc-product { grid-column: 1 / -1; }
+    .tw-calc-form input, .tw-calc-form select { height: 48px; padding: 0 12px; border: 1px solid var(--btn-border); background: #fff; font: inherit; font-weight: 400; font-size: 16px; width: 100%; }
+    .tw-calc-form select { -webkit-appearance: none; appearance: none; padding-right: 44px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23231c16' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 14px center / 18px 18px; }
+    .tw-calc-form input:focus-visible, .tw-calc-form select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .tw-calc-form .btn-arrow { height: 48px; justify-content: center; }
+    .tw-calc-error { grid-column: 1 / -1; font-size: 14px; color: #b42318; }
+    .tw-calc-result { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; padding: 32px; background: var(--accent-pale); }
+    .tw-calc-result p { font-size: 15px; color: var(--ink-muted); }
+    .tw-calc-result strong { display: block; margin-top: 4px; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 36px; line-height: 44px; color: var(--ink-primary); }
+    .tw-calc-note { font-size: 14px !important; line-height: 22px; }
+    .tw-calc-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    @media (min-width: 1101px) {
+      .tw-calc-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+    }
+    @media (max-width: 1100px) {
+      .tw-calc-box { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .tw-calc .container { padding-top: 48px; padding-bottom: 48px; }
+      .tw-calc-form { grid-template-columns: 1fr 1fr; padding: 20px; }
+      .tw-calc-form .btn-arrow { grid-column: 1 / -1; }
+      .tw-calc-result { padding: 20px; }
+      .tw-calc-actions .btn-arrow { flex: 1 1 100%; justify-content: center; }
+    }
+
+    @media (min-width: 761px) { .feature-tiles--four { grid-template-columns: repeat(4, 1fr); } }
+
+    .explorer .material-tab.material-tab--text, .explorer .material-tab.material-tab--text:first-child, .explorer .material-tab.material-tab--text:last-child { display: flex; align-items: center; justify-content: center; text-align: center; }
+    .explorer .material-tab.material-tab--text > .tab-text { align-self: center; }
+    @media (min-width: 1101px) { .explorer .material-tab.material-tab--text, .explorer .material-tab.material-tab--text:first-child, .explorer .material-tab.material-tab--text:last-child { justify-content: flex-start; text-align: left; } }
+
+    /* ---------- Taiwan homepage additions ---------- */
+    :root {
+      --font-sans: 'Roboto', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Archivo', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    }
+    :lang(zh-Hant-TW) body { line-height: 1.7; }
+    :lang(zh-Hant-TW) h1, :lang(zh-Hant-TW) h2, :lang(zh-Hant-TW) h3 { font-weight: 700; }
+    :lang(zh-Hant-TW) .stage-title { letter-spacing: 0.04em; }
+    .tw-todo { display: inline-block; margin-left: 4px; padding: 0 8px; border: 1px dashed var(--accent-text); color: var(--accent-text); font-size: 13px; line-height: 20px; font-weight: 400; vertical-align: middle; }
+    .btn-line .line-dot { width: 20px; height: 20px; border-radius: 6px; background: #06C755; display: inline-flex; align-items: center; justify-content: center; color: #fff; font-size: 9px; font-weight: 700; }
+    .btn-line { gap: 10px; }
+
+    /* Flagship tag on the outdoor section */
+    .tw-flag { display: inline-block; width: fit-content; align-self: flex-start; margin-bottom: 12px; padding: 2px 10px; background: var(--accent-pale); color: var(--accent-text); font-size: 14px; line-height: 22px; }
+    .tw-four { grid-template-columns: repeat(4, 1fr) !important; }
+
+    /* More product lines */
+    .tw-lines { padding: 96px 0; }
+    .tw-lines-grid { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
+    .tw-lines-grid .media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--bg-photo-fallback); }
+    .tw-lines-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    .tw-lines-grid a:hover img { transform: scale(1.03); }
+    .tw-lines-grid h3 { margin-top: 16px; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 30px; color: var(--ink-primary); }
+    .tw-lines-grid p { margin-top: 6px; font-size: 16px; line-height: 26px; color: var(--ink-muted); }
+    .tw-lines-grid .tw-more { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; color: var(--accent-text); font-size: 16px; }
+    .tw-lines-grid a:hover .arrow-icon { transform: translateX(4px); }
+    .tw-soon .media img { filter: saturate(.6) brightness(1.05); opacity: .75; }
+    .tw-soon-tag { position: absolute; left: 12px; top: 12px; padding: 2px 10px; background: rgba(35, 28, 22, .82); color: #fff; font-size: 13px; line-height: 20px; }
+
+    /* Estimate band */
+    .tw-estimate { background: var(--bg-raised); }
+    .tw-estimate .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding-top: 56px; padding-bottom: 56px; }
+    .tw-estimate p { margin-top: 6px; font-size: 17px; line-height: 28px; color: var(--ink-muted); }
+
+
+    /* Outdoor education blocks */
+    .tw-life { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+    .tw-life .media { aspect-ratio: 4 / 3; overflow: hidden; background: var(--bg-photo-fallback); }
+    .tw-life img { width: 100%; height: 100%; object-fit: cover; }
+    .tw-life h4 { margin-top: 14px; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 18px; line-height: 26px; color: var(--ink-primary); }
+    .tw-life p { margin-top: 4px; font-size: 16px; line-height: 26px; color: var(--ink-muted); }
+    .tw-life-note { margin-top: 24px; }
+    .tw-stats.tw-stats--row { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--rule-main); }
+    @media (max-width: 760px) { .tw-stats.tw-stats--row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 1100px) { .tw-life { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .tw-life { grid-template-columns: 1fr; } }
+
+    .tw-edu { margin-top: 64px; }
+    .tw-edu + .tw-edu { margin-top: 72px; }
+    .tw-edu-title { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 26px; line-height: 34px; color: var(--ink-primary); }
+    .tw-edu-lead { margin-top: 8px; max-width: 720px; font-size: 17px; line-height: 28px; color: var(--ink-muted); }
+    .tw-what { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+    .tw-what .media { aspect-ratio: 16 / 10; overflow: hidden; background: var(--bg-photo-fallback); }
+    .tw-what img { width: 100%; height: 100%; object-fit: cover; }
+    .tw-stats { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; margin-top: 28px; }
+    .tw-stats strong { display: block; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 28px; line-height: 34px; color: var(--ink-primary); }
+    .tw-stats span { display: block; margin-top: 2px; font-size: 15px; line-height: 22px; color: var(--ink-muted); }
+    .tw-vs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px; }
+    .tw-vs > div { padding: 24px; border: 1px solid var(--rule-main); background: #fff; }
+    .tw-vs > div.is-onyx { border-color: var(--accent-text); box-shadow: inset 0 0 0 1px var(--accent-text); background: #fffaf6; }
+    .tw-vs h4 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 18px; line-height: 26px; color: var(--ink-primary); }
+    .tw-vs .is-onyx h4 { color: var(--accent-text); }
+    .tw-vs ul { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 26px; color: var(--ink-muted); }
+    .tw-vs .is-onyx ul { color: var(--ink-primary); }
+    .tw-vs li { display: flex; gap: 10px; }
+    .tw-vs li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 10px; border-radius: 50%; background: var(--rule-main); }
+    .tw-vs .is-onyx li::before { background: var(--accent-text); }
+    .tw-replace { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+    .tw-replace li { padding-top: 16px; border-top: 2px solid var(--ink-primary); }
+    .tw-replace h4 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 18px; line-height: 26px; }
+    .tw-replace p { margin-top: 4px; font-size: 16px; line-height: 26px; color: var(--ink-muted); }
+    .tw-case { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+    .tw-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .tw-pair figure { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--bg-photo-fallback); }
+    .tw-pair img { width: 100%; height: 100%; object-fit: cover; }
+    .tw-pair figcaption { position: absolute; left: 8px; top: 8px; padding: 2px 10px; background: rgba(35, 28, 22, .78); color: #fff; font-size: 13px; line-height: 20px; }
+    .tw-text-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; color: var(--accent-text); font-size: 16px; }
+    .tw-text-link:hover .arrow-icon { transform: translateX(4px); }
+    #outdoor .spec-strip { margin-top: 64px; }
+    @media (max-width: 1100px) {
+      .tw-what, .tw-case { grid-template-columns: 1fr; gap: 24px; }
+    }
+    @media (max-width: 760px) {
+      .tw-edu { margin-top: 48px; } .tw-edu + .tw-edu { margin-top: 56px; }
+      .tw-edu-title { font-size: 22px; line-height: 30px; }
+      .tw-vs, .tw-replace { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 1100px) { #outdoor .explorer--photos .material-tabs { grid-template-columns: repeat(4, 1fr) !important; } }
+    @media (max-width: 1100px) {
+      .tw-four { grid-template-columns: repeat(2, 1fr) !important; }
+      .tw-lines-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 760px) {
+      .tw-lines { padding: 64px 0; }
+      .tw-lines-grid { grid-template-columns: 1fr; }
+      .tw-four { grid-template-columns: 1fr 1fr !important; }
+      .tw-estimate .btn-arrow { width: 100%; justify-content: center; }
+    }
+
+    /* Hover states for every button */
+    .btn-arrow:not(.btn-primary):not(.btn-line):hover { background-color: var(--bg-raised); border-color: var(--ink-primary); }
+    .btn-header-find:hover { background-color: #eafaf0; border-color: #06C755; }
+    .btn-header-find:active { background-color: #d5f4e1; }
+    .btn-header-partner { transition: background-color 120ms ease; }
+    .btn-header-partner:hover { opacity: 1; background-color: var(--accent-hover); }
+    .btn-header-partner:active { background-color: var(--accent-text); }
+    .btn-line:hover { background-color: #eafaf0; border-color: #06C755; }
+    .btn-line:active { background-color: #d5f4e1; }
+    .tw-calc-detail, .tw-est-detail { margin-top: 6px; font-size: 14px; line-height: 22px; color: var(--ink-muted); }
+
+    /* Price calculator drawer */
+    .nav-calc { display: inline-flex; align-items: center; gap: 6px; }
+    .nav-calc .tw-calc-ico { width: 18px; height: 18px; color: var(--accent-text); flex: none; }
+    .nav-calc:hover { color: var(--accent-text); }
+    .tw-drawer { position: fixed; inset: 0 0 0 auto; width: min(440px, 100vw); height: 100%; max-height: 100%; max-width: 100vw; margin: 0; padding: 0; border: 0; background: var(--bg-page, #fff); color: var(--ink-primary); box-shadow: -12px 0 40px rgba(0,0,0,.18); }
+    .tw-drawer[open] { display: flex; flex-direction: column; animation: tw-drawer-in .25s ease-out; }
+    .tw-drawer::backdrop { background: rgba(20, 16, 12, .45); }
+    @keyframes tw-drawer-in { from { transform: translateX(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .tw-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 16px 12px 28px; }
+    .tw-drawer-head h2 { font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 34px; }
+    .tw-drawer-close { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--ink-primary); cursor: pointer; }
+    .tw-drawer-close:hover { background: var(--bg-raised); }
+    .tw-drawer-close svg { width: 24px; height: 24px; }
+    .tw-drawer-body { flex: 1; overflow-y: auto; padding: 0 28px 24px; }
+    .tw-drawer-lead { font-size: 16px; line-height: 26px; color: var(--ink-muted); margin-bottom: 24px; }
+    .tw-drawer form { display: flex; flex-direction: column; gap: 20px; }
+    .tw-drawer label { display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 500; }
+    .tw-drawer-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .tw-drawer input, .tw-drawer select { height: 48px; width: 100%; padding: 0 12px; border: 1px solid var(--btn-border); background: #fff; font: inherit; font-weight: 400; font-size: 16px; color: var(--ink-primary); }
+    .tw-drawer select { -webkit-appearance: none; appearance: none; padding-right: 44px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23231c16' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 14px center / 18px 18px; }
+    .tw-drawer input:focus-visible, .tw-drawer select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .tw-drawer form .btn-arrow { justify-content: center; }
+    .tw-drawer-error { font-size: 14px; color: #b42318; }
+    .tw-drawer-result { margin-top: 28px; padding: 24px; background: var(--accent-pale, #fbeadf); }
+    .tw-drawer-result > p:first-child { font-size: 15px; color: var(--ink-muted); }
+    .tw-drawer-result strong { display: block; margin-top: 4px; font-family: var(--font-display); font-weight: 600; font-size: 36px; line-height: 44px; }
+    .tw-drawer-note { margin-top: 12px; font-size: 14px; line-height: 22px; color: var(--ink-muted); }
+    .tw-drawer-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px 28px 24px; border-top: 1px solid var(--rule-main); }
+    .tw-drawer-foot .btn-arrow { justify-content: center; padding-left: 12px; padding-right: 12px; }
+    @media (max-width: 560px) {
+      .tw-drawer { inset: auto 0 0 0; width: 100vw; height: auto; max-height: 92svh; box-shadow: 0 -12px 40px rgba(0,0,0,.18); }
+      .tw-drawer[open] { animation-name: tw-sheet-in; }
+      @keyframes tw-sheet-in { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+      .tw-drawer-head, .tw-drawer-body, .tw-drawer-foot { padding-left: 20px; padding-right: 20px; }
+      .tw-drawer-foot { grid-template-columns: 1fr; }
+      .tw-drawer-foot .btn-primary { order: -1; }
+    }
+    @media (prefers-reduced-motion: reduce) { .tw-drawer[open] { animation: none; } }
+    .spec-strip--facts { display: block; margin-top: 32px; }
+    .spec-strip .line-facts { display: grid; gap: 0; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--rule-main); }
+    .spec-strip .line-facts > div { grid-column: span 2; padding: 20px 24px; border-bottom: 1px solid var(--rule-main); }
+    .spec-strip .line-facts > .fact-start { padding-left: 0; }
+    .spec-strip .line-facts > div:not(.fact-start) { border-left: 1px solid var(--rule-main); }
+    .spec-strip .line-facts > .fact-wide { grid-column: span 3; }
+    .spec-strip .line-facts > .fact-full { grid-column: 1 / -1; }
+    .spec-strip .line-facts dt { font-size: 14px; line-height: 20px; color: var(--ink-muted); margin-bottom: 4px; }
+    .spec-strip .line-facts dd { font-size: 18px; line-height: 26px; color: var(--ink-primary); }
+    .spec-strip--facts .line-actions { display: flex; justify-content: flex-end; margin-top: 24px; }
+    @media (max-width: 760px) {
+      .spec-strip .line-facts { grid-template-columns: 1fr; }
+      .spec-strip .line-facts > div, .spec-strip .line-facts > .fact-wide, .spec-strip .line-facts > .fact-full { grid-column: 1 / -1; padding: 14px 0; border-left: 0 !important; }
+      .spec-strip .line-facts dd { font-size: 16px; line-height: 24px; }
+      .spec-strip--facts .line-actions { margin-top: 20px; }
+      .spec-strip--facts .line-actions .btn-arrow { width: 100%; justify-content: center; }
+    }
+    /* Hero text changes with each slide */
+    .stage-text { transition: opacity 250ms ease, transform 250ms ease; }
+    .stage-text.is-swapping { opacity: 0; transform: translateY(8px); }
+    .stage-sub { margin-top: 16px; max-width: 760px; font-size: 22px; line-height: 32px; animation: lift 800ms ease 950ms both; }
+    @media (max-width: 760px) { .stage-sub { margin-top: 12px; font-size: 17px; line-height: 26px; } }
+    @media (prefers-reduced-motion: reduce) { .stage-text { transition: none; } .stage-sub { animation: none !important; } }
+    @media (max-width: 480px) { .stage-actions { display: grid; grid-template-columns: max-content; } .stage-actions .btn-arrow { justify-content: space-between; } }
+    .faq-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .faq-actions .btn-arrow { margin-top: 0; }
+    @media (max-width: 480px) { .faq-actions { display: grid; grid-template-columns: max-content; } .faq-actions .btn-arrow { justify-content: space-between; } }
+    .stage-sub { text-wrap: balance; }
+    .faq-all { display: inline-block; margin-top: 16px; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+
+    .tw-gbadge { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 12px; font-size: 16px; line-height: 24px; color: var(--ink-primary); text-decoration: none; }
+    .tw-gbadge:hover { color: var(--accent-text); }
+    .tw-gbadge b { font-weight: 700; }
+    .tw-gbadge-stars { display: inline-flex; color: #e0a526; }
+    .tw-reviews { padding-top: 80px; padding-bottom: 32px; }
+    .tw-reviews-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+    .tw-reviews-head .tw-gbadge { margin-top: 0; }
+    .tw-reviews-list { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+    .tw-review { display: flex; flex-direction: column; gap: 12px; padding: 24px; background: var(--bg-raised); }
+    .tw-review-stars { display: inline-flex; color: #e0a526; }
+    .tw-review-text { font-size: 16px; line-height: 26px; color: var(--ink-primary); display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+    .tw-review-by { margin-top: auto; display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+    .tw-review-by img { width: 32px; height: 32px; border-radius: 50%; }
+    .tw-review-by a { color: var(--ink-primary); }
+    .tw-reviews-source { margin-top: 16px; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+    .tw-reviews-source a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+    @media (min-width: 1101px) { .tw-reviews-list > li:first-child:nth-last-child(3n+2) { grid-column: span 2; } .tw-reviews-list > li:first-child:nth-last-child(3n+1):not(:only-child) { grid-column: span 3; } }
+    @media (max-width: 1100px) { .tw-reviews-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 761px) and (max-width: 1100px) { .tw-reviews-list > li:first-child:nth-last-child(odd) { grid-column: span 2; } }
+    @media (max-width: 760px) {
+      .tw-reviews { padding-top: 56px; }
+      .tw-reviews-list { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-right: calc(-1 * var(--gutter, 20px)); padding-right: var(--gutter, 20px); }
+      .tw-reviews-list::-webkit-scrollbar { display: none; }
+      .tw-reviews-list > li { flex: 0 0 84%; scroll-snap-align: start; }
+    }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "到府丈量要收費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "百葉窗到府丈量免費。戶外防風簾的丈量費是 NT$1,000，正式下單後全額折抵訂單金額。也可以先透過 LINE 傳照片，免費做線上初步評估。"}}]}</script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="wordmark"><img src="images/onyx-logo.svg" width="322" height="119" alt="安妮格思 ONYX 首頁"></a>
+      <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="選單"><svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path class="menu-icon__top" d="M4 7h16"/><path class="menu-icon__mid" d="M4 12h16"/><path class="menu-icon__bot" d="M4 17h16"/></svg></button>
+      <nav id="main-nav" class="main-nav" aria-label="主選單">
+        <a href="outdoor-tw-v1.html">戶外防風簾</a>
+        <a href="shutters-tw-v1.html">百葉窗</a>
+        <a href="#indoor">室內捲簾</a>
+
+        <a href="faq-tw-v1.html">常見問題</a>
+        <a href="blog-tw-v1.html">知識專欄</a>
+        <a href="#calc" class="nav-calc" data-open-calc><svg class="tw-calc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18h.01M12 18h3.5"/></svg>價格試算</a>
+        <a href="https://line.me/R/ti/p/@zpq4140b" class="nav-find" target="_blank" rel="noopener">LINE 諮詢</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-header-find" target="_blank" rel="noopener">LINE 諮詢</a>
+      <a href="contact-tw-v1.html" class="btn-header-partner">聯絡我們安排丈量</a>
+    </div>
+    <div class="header-rule" aria-hidden="true"></div>
+  </header>
+
+  <!-- Hero -->
+  <section class="stage" aria-labelledby="stage-title">
+    <div class="stage-view">
+      <div class="scenes">
+        <figure class="scene scene--daylight is-active"><img src="images/tw/hero-balcony.webp" alt="台灣住宅 L 型陽台裝上安妮格思戶外防風簾，窗外是城市景觀" style="object-position:50% 45%"></figure>
+        <figure class="scene" aria-hidden="true"><img src="images/juice/juice-b993d7c7-11.jpg" alt="木質百葉窗在客廳窗前透出溫暖光線" style="object-position:62% 50%"></figure>
+        <figure class="scene" aria-hidden="true"><img src="images/site/shade-zebra.webp" alt="客廳窗前的斑馬簾柔和地調整光線" style="object-position:50% 50%"></figure>
+      </div>
+      <div class="louvers" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span></div>
+      <div class="stage-copy container">
+        <div class="stage-text">
+          <h1 class="stage-title" id="stage-title"><span class="rise">為台灣氣候打造的</span> <span class="rise rise-2"><em>戶外防風簾</em></span></h1>
+          <p class="stage-sub" id="stage-sub">擋風、擋雨、遮陽，收起來又能保留開闊的視野</p>
+        </div>
+        <div class="stage-actions">
+          <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-on-photo" target="_blank" rel="noopener">LINE 免費諮詢 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <a href="contact-tw-v1.html" class="btn-arrow btn-primary">聯絡我們安排丈量 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+      <nav class="picks container" aria-label="前往產品">
+        <a class="pick is-active" href="#outdoor"><span class="pick-progress" aria-hidden="true"></span><img src="images/tw/hero-balcony.webp" alt=""><span class="pick-label">戶外防風簾 <svg class="pick-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="4" x2="12" y2="20"></line><polyline points="6 14 12 20 18 14"></polyline></svg></span></a>
+        <a class="pick" href="#shutters"><span class="pick-progress" aria-hidden="true"></span><img src="images/juice/juice-b993d7c7-11.jpg" alt=""><span class="pick-label">百葉窗 <svg class="pick-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="4" x2="12" y2="20"></line><polyline points="6 14 12 20 18 14"></polyline></svg></span></a>
+        <a class="pick" href="#indoor"><span class="pick-progress" aria-hidden="true"></span><img src="images/site/shade-zebra.webp" alt=""><span class="pick-label">室內捲簾 <svg class="pick-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="4" x2="12" y2="20"></line><polyline points="6 14 12 20 18 14"></polyline></svg></span></a>
+      </nav>
+      <button class="motion-toggle" type="button" hidden>暫停輪播</button>
+    </div>
+  </section>
+
+  <section class="why-strip" aria-labelledby="why-strip-title">
+    <div class="container">
+    <h2 class="section-headline" id="why-strip-title">安心選擇安妮格思</h2>
+    <ul>
+      <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 17c-4-2.4-2.4-6 0-3.8 2.4-2.2 4 1.4 0 3.8z"/></svg><div><h3>美國加州品牌</h3><p>在加州服務多年，現在台灣也有據點</p></div></li>
+      <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2"/><path d="M10 10l2 2"/><path d="M13 7l2 2"/></svg><div><h3>量身訂製</h3><p>每扇窗、每個陽台都依實際尺寸製作</p></div></li>
+      <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6a4 4 0 0 0-5.3 5.3L3.5 17a2.1 2.1 0 0 0 3 3l5.7-5.7A4 4 0 0 0 17.5 9l-2.8 2.8-2.5-2.5z"/></svg><div><h3>專業安裝團隊</h3><p>從丈量到安裝，一次到位</p></div></li>
+    </ul>
+    </div>
+  </section>
+
+  <!-- Flagship: outdoor shades -->
+  <section id="outdoor" class="line-section line-section--compact" aria-labelledby="outdoor-title">
+    <div class="container">
+      <div class="explorer explorer--six explorer--photos">
+        <div class="explorer-side">
+          <a class="line-head" href="outdoor-tw-v1.html">
+          <span class="tw-flag">主打產品</span>
+          <h2 class="section-headline" id="outdoor-title">戶外防風簾</h2>
+          <p class="lead-text">擋風、擋雨、遮陽，收起來又能保留開闊的視野。專為台灣多雨、強風的氣候設計。</p>
+          </a>
+          <div class="material-tabs" role="tablist" aria-label="戶外防風簾適用空間"><button type="button" class="material-tab material-tab--text" role="tab" id="tw-tab-rear" aria-controls="tw-rear" aria-selected="true"><span class="tab-text"><span class="tab-name"><span class="material-name">後陽台</span></span></span></button><button type="button" class="material-tab material-tab--text" role="tab" id="tw-tab-front" aria-controls="tw-front" aria-selected="false" tabindex="-1"><span class="tab-text"><span class="tab-name"><span class="material-name">前陽台</span></span></span></button><button type="button" class="material-tab material-tab--text" role="tab" id="tw-tab-corner" aria-controls="tw-corner" aria-selected="false" tabindex="-1"><span class="tab-text"><span class="tab-name"><span class="material-name">L 型轉角</span></span></span></button><button type="button" class="material-tab material-tab--text" role="tab" id="tw-tab-laundry" aria-controls="tw-laundry" aria-selected="false" tabindex="-1"><span class="tab-text"><span class="tab-name"><span class="material-name">洗衣空間</span></span></span></button></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="tw-rear" aria-labelledby="tw-tab-rear" tabindex="0">
+          <div class="media"><img src="images/tw/space-rear.webp" alt="後陽台放下戶外防風簾，看出去是山景與住宅"></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="tw-front" aria-labelledby="tw-tab-front" tabindex="0" hidden>
+          <div class="media"><img src="images/tw/space-front.webp" alt="前陽台放下戶外防風簾，保留城市景觀"></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="tw-corner" aria-labelledby="tw-tab-corner" tabindex="0" hidden>
+          <div class="media"><img src="images/tw/space-corner.webp" alt="L 型轉角陽台的兩面都裝上戶外防風簾"></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="tw-laundry" aria-labelledby="tw-tab-laundry" tabindex="0" hidden>
+          <div class="media"><img src="images/tw/space-laundry.webp" alt="後陽台洗衣空間放下戶外防風簾"></div>
+        </div>
+      </div>
+
+      <div class="tw-edu">
+        <h3 class="tw-edu-title">台灣的陽台，最需要它</h3>
+        <p class="tw-edu-lead">颱風、梅雨、西曬、蚊子，這些台灣生活的日常困擾，一片防風簾就能解決。</p>
+        <ul class="tw-life">
+          <li><div class="media"><img src="images/tw/protect-wind.webp" alt="颱風天強風吹向陽台，防風簾放下後陽台內不受影響" loading="lazy"></div><h4>颱風天不用再擔心</h4><p>強風豪雨擋在陽台外，不用急著收東西、搬盆栽。</p></li>
+          <li><div class="media"><img src="images/tw/protect-appliance.webp" alt="後陽台的洗衣機與晾衣空間被防風簾保護" loading="lazy"></div><h4>梅雨季衣服照樣晾</h4><p>下雨天也能在後陽台晾衣服，洗衣機不再日曬雨淋。</p></li>
+          <li><div class="media"><img src="images/tw/protect-sun.webp" alt="午後陽光照在放下防風簾的陽台，室內光線柔和" loading="lazy"></div><h4>擋住午後西曬</h4><p>房間不再悶熱，冷氣不用開那麼強。</p></li>
+          <li><div class="media"><img src="images/tw/protect-insect.webp" alt="防風簾放下後，蚊蟲與鄰居的油煙被擋在陽台外" loading="lazy"></div><h4>蚊子、油煙少一點</h4><p>夏天的蚊子、鄰居的油煙比較不會飄進來。</p></li>
+        </ul>
+        <ul class="tw-stats tw-stats--row" aria-label="檢測與實測數據">
+          <li><strong>1600 Pa</strong><span>通過 TAF 認證實驗室抗風壓測試</span></li>
+          <li><strong>13 級</strong><span>可抵擋的強風等級</span></li>
+          <li><strong>90%</strong><span>阻隔紫外線</span></li>
+          <li><strong>近 10°C</strong><span>實測玻璃表面降溫</span></li>
+        </ul>
+      </div>
+
+      <div class="tw-edu">
+        <h3 class="tw-edu-title">為什麼要裝在戶外？</h3>
+        <p class="tw-edu-lead">室內窗簾擋的是已經進到屋裡的熱。戶外防風簾在陽光照到玻璃前就先擋下來，降溫效果更明顯。</p>
+        <div class="tw-vs">
+          <div>
+            <h4>室內窗簾</h4>
+            <ul><li>熱已經穿過玻璃進到室內</li><li>擋不住陽台的風和雨</li><li>陽台還是會曬到、淋到</li></ul>
+          </div>
+          <div class="is-onyx">
+            <h4>戶外防風簾</h4>
+            <ul><li>在玻璃外就擋下熱能，冷氣更省力</li><li>強風、斜雨都擋在陽台外</li><li>陽台變成全天候都能用的空間</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="spec-strip spec-strip--facts">
+        <dl class="line-facts"><div class="fact-full fact-start"><dt>到府丈量</dt><dd>NT$1,000，下單後全額折抵</dd></div></dl>
+        <div class="line-actions">
+          <a href="outdoor-tw-v1.html" class="btn-arrow btn-primary line-all">了解戶外防風簾 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shutters -->
+  <section id="shutters" class="line-section line-section--compact line-section--raised" aria-labelledby="shutters-title">
+    <div class="container">
+      <div class="explorer">
+        <div class="explorer-side">
+          <a class="line-head" href="shutters-tw-v1.html">
+          <h2 class="section-headline" id="shutters-title">百葉窗</h2>
+          <p class="lead-text">轉動葉片就能調整光線和隱私，不用在全開和全關之間選。實木、PVC 與複合材都能依尺寸訂做。</p>
+          </a>
+          <div class="material-tabs" role="tablist" aria-label="百葉窗材質"><button type="button" class="material-tab" role="tab" id="mat-tab-basswood" aria-labelledby="mat-tab-basswood-name" aria-describedby="mat-tab-basswood-desc" aria-controls="mat-basswood" aria-selected="true"><img src="images/site/shutter-basswood.webp" alt=""><span class="tab-text"><span class="tab-name" id="mat-tab-basswood-name"><span class="material-name">椴木</span></span><span class="tab-desc" id="mat-tab-basswood-desc">有全椴木與小椴木，質地細緻、重量輕，是經典的實木選擇。</span></span></button><button type="button" class="material-tab" role="tab" id="mat-tab-paulownia" aria-labelledby="mat-tab-paulownia-name" aria-describedby="mat-tab-paulownia-desc" aria-controls="mat-paulownia" aria-selected="false" tabindex="-1"><img src="images/site/shutter-sycamore.webp" alt=""><span class="tab-text"><span class="tab-name" id="mat-tab-paulownia-name"><span class="material-name">桐木</span></span><span class="tab-desc" id="mat-tab-paulownia-desc">預算與質感兼顧的實木選擇。</span></span></button><button type="button" class="material-tab" role="tab" id="mat-tab-pvc" aria-labelledby="mat-tab-pvc-name" aria-describedby="mat-tab-pvc-desc" aria-controls="mat-pvc" aria-selected="false" tabindex="-1"><img src="images/site/shutter-us-polyvinyl.webp" alt=""><span class="tab-text"><span class="tab-name" id="mat-tab-pvc-name"><span class="material-name">PVC</span></span><span class="tab-desc" id="mat-tab-pvc-desc">防潮、不變形，適合浴室與廚房。</span></span></button><button type="button" class="material-tab" role="tab" id="mat-tab-composite" aria-labelledby="mat-tab-composite-name" aria-describedby="mat-tab-composite-desc" aria-controls="mat-composite" aria-selected="false" tabindex="-1"><img src="images/site/shutter-mdf-hybrid.webp" alt=""><span class="tab-text"><span class="tab-name" id="mat-tab-composite-name"><span class="material-name">複合材</span></span><span class="tab-desc" id="mat-tab-composite-desc">結合不同材料，穩定又耐用。</span></span></button></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="mat-basswood" aria-labelledby="mat-tab-basswood" tabindex="0">
+          <div class="media"><img src="images/site/shutter-basswood.webp" alt="白色椴木百葉窗與沙發"></div>
+          <div class="material-caption"><p>有全椴木與小椴木，質地細緻、重量輕，是經典的實木選擇。</p></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="mat-paulownia" aria-labelledby="mat-tab-paulownia" tabindex="0" hidden>
+          <div class="media"><img src="images/site/shutter-sycamore.webp" alt="明亮客廳裡的木質百葉窗"></div>
+          <div class="material-caption"><p>預算與質感兼顧的實木選擇。</p></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="mat-pvc" aria-labelledby="mat-tab-pvc" tabindex="0" hidden>
+          <div class="media"><img src="images/site/shutter-us-polyvinyl.webp" alt="落地窗與高窗上的白色 PVC 百葉窗"></div>
+          <div class="material-caption"><p>防潮、不變形，適合浴室與廚房。</p></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="mat-composite" aria-labelledby="mat-tab-composite" tabindex="0" hidden>
+          <div class="media"><img src="images/site/shutter-mdf-hybrid.webp" alt="深色牆面上的深色百葉窗"></div>
+          <div class="material-caption"><p>結合不同材料，穩定又耐用。</p></div>
+        </div>
+      </div>
+      <div class="spec-strip spec-strip--facts">
+        <dl class="line-facts"><div class="fact-start"><dt>材質</dt><dd>椴木、桐木、PVC、複合材</dd></div><div><dt>其他實木</dt><dd>柚木、水曲柳</dd></div><div><dt>葉片調整</dt><dd>無拉繩撥桿</dd></div><div class="fact-wide fact-start"><dt>交期</dt><dd>約 6～8 週</dd></div><div class="fact-wide"><dt>保固</dt><dd>10 年</dd></div></dl>
+        <div class="line-actions">
+          <a href="shutters-tw-v1.html" class="btn-arrow btn-primary line-all">了解百葉窗 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Indoor shades -->
+  <section id="indoor" class="line-section line-section--compact" aria-labelledby="indoor-title">
+    <div class="container">
+      <div class="explorer">
+        <div class="explorer-side">
+          <div class="line-head">
+          <h2 class="section-headline" id="indoor-title">室內捲簾</h2>
+          <p class="lead-text">四種款式，從簡約到溫暖都有，輕鬆調整光線與隱私。</p>
+          </div>
+          <div class="material-tabs" role="tablist" aria-label="室內捲簾款式"><button type="button" class="material-tab" role="tab" id="shade-tab-roller" aria-labelledby="shade-tab-roller-name" aria-describedby="shade-tab-roller-desc" aria-controls="shade-roller" aria-selected="true"><img src="images/site/shade-roller.webp" alt=""><span class="tab-text"><span class="tab-name" id="shade-tab-roller-name"><span class="material-name">捲簾</span></span><span class="tab-desc" id="shade-tab-roller-desc">簡潔俐落，操作順暢，兼顧採光與隱私。</span></span></button><button type="button" class="material-tab" role="tab" id="shade-tab-zebra" aria-labelledby="shade-tab-zebra-name" aria-describedby="shade-tab-zebra-desc" aria-controls="shade-zebra" aria-selected="false" tabindex="-1"><img src="images/site/shade-zebra.webp" alt=""><span class="tab-text"><span class="tab-name" id="shade-tab-zebra-name"><span class="material-name">斑馬簾</span></span><span class="tab-desc" id="shade-tab-zebra-desc">透光與遮光條紋交錯，可以隨時調整光線。</span></span></button><button type="button" class="material-tab" role="tab" id="shade-tab-blinds" aria-labelledby="shade-tab-blinds-name" aria-describedby="shade-tab-blinds-desc" aria-controls="shade-blinds" aria-selected="false" tabindex="-1"><img src="images/site/shade-fabric-blinds.webp" alt=""><span class="tab-text"><span class="tab-name" id="shade-tab-blinds-name"><span class="material-name">面料百葉</span></span><span class="tab-desc" id="shade-tab-blinds-desc">布料葉片可以調整角度，溫暖又柔和。</span></span></button><button type="button" class="material-tab" role="tab" id="shade-tab-honeycomb" aria-labelledby="shade-tab-honeycomb-name" aria-describedby="shade-tab-honeycomb-desc" aria-controls="shade-honeycomb" aria-selected="false" tabindex="-1"><img src="images/site/shade-honeycomb.webp" alt=""><span class="tab-text"><span class="tab-name" id="shade-tab-honeycomb-name"><span class="material-name">蜂巢簾</span></span><span class="tab-desc" id="shade-tab-honeycomb-desc">蜂巢結構能隔熱，也能減少噪音。</span></span></button></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="shade-roller" aria-labelledby="shade-tab-roller" tabindex="0">
+          <div class="media"><img src="images/site/shade-roller.webp" alt="餐廳大窗上的透光捲簾"></div>
+          <div class="material-caption"><p>簡潔俐落，操作順暢，兼顧採光與隱私。</p></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="shade-zebra" aria-labelledby="shade-tab-zebra" tabindex="0" hidden>
+          <div class="media"><img src="images/site/shade-zebra.webp" alt="客廳窗前的斑馬簾"></div>
+          <div class="material-caption"><p>透光與遮光條紋交錯，可以隨時調整光線。</p></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="shade-blinds" aria-labelledby="shade-tab-blinds" tabindex="0" hidden>
+          <div class="media"><img src="images/site/shade-fabric-blinds.webp" alt="臥室三扇窗上的面料百葉"></div>
+          <div class="material-caption"><p>布料葉片可以調整角度，溫暖又柔和。</p></div>
+        </div>
+        <div class="material-panel" role="tabpanel" id="shade-honeycomb" aria-labelledby="shade-tab-honeycomb" tabindex="0" hidden>
+          <div class="media"><img src="images/site/shade-honeycomb.webp" alt="書房裡的蜂巢簾"></div>
+          <div class="material-caption"><p>蜂巢結構能隔熱，也能減少噪音。</p></div>
+        </div>
+      </div>
+      <div class="spec-strip spec-strip--facts">
+        <dl class="line-facts"><div class="fact-start"><dt>款式</dt><dd>捲簾、斑馬簾、面料百葉、蜂巢簾</dd></div><div><dt>面料</dt><dd>透光、遮光</dd></div><div><dt>操作方式</dt><dd>拉珠、電動或無拉繩</dd></div></dl>
+        <div class="line-actions">
+          <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-primary line-all" target="_blank" rel="noopener">LINE 詢問室內捲簾 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Onyx -->
+  <section id="why-onyx" class="why-dealers" aria-labelledby="why-title">
+    <div class="container why-split">
+      <div class="why-photo-large"><img src="images/tw/install-safety.webp" alt="安妮格思安裝人員配戴安全設備施工"></div>
+      <div>
+        <h2 class="section-headline" id="why-title">為什麼選擇安妮格思</h2>
+        <p class="why-lead">從戶外到室內，我們用同樣的標準為台灣的家挑選、訂做和安裝窗飾。</p>
+        <ul class="why-grid-four">
+          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><h3>一次規劃全家窗飾</h3><p>戶外防風簾、百葉窗、室內捲簾，一個團隊就能搞定。</p></li>
+          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-15.5-6.3L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 15.5 6.3L21 16"/><path d="M16 16h5v5"/></svg><h3>戶外防風簾專家</h3><p>率先把戶外防風簾引進台灣，提供多種款式與面料，最了解台灣的陽台。</p></li>
+          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2"/><path d="M10 10l2 2"/><path d="M13 7l2 2"/></svg><h3>專人到府丈量</h3><p>尺寸量得準，裝起來才好看、好用。</p></li>
+          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><h3>誠實、服務</h3><p>報價透明，台灣各地都有售後服務。</p></li>
+        </ul>
+        <div class="action-lead">
+          <a href="contact-tw-v1.html" class="btn-arrow btn-primary">聯絡我們安排丈量 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <p class="action-note">百葉窗免費丈量；戶外防風簾丈量費 NT$1,000，下單後全額折抵</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price estimate -->
+  <section id="estimate" class="tw-calc" aria-labelledby="estimate-title">
+    <div class="container">
+      <div class="tw-calc-head">
+        <h2 class="section-headline" id="estimate-title">30 秒估算價格</h2>
+        <p>選好產品，輸入寬度與高度，馬上看到預估金額。</p>
+      </div>
+      <div class="tw-calc-box">
+        <form id="tw-calc-form" class="tw-calc-form" data-calc data-out="tw-calc-total" data-err="tw-calc-error" data-detail="tw-calc-detail" novalidate>
+          <label class="tw-calc-product">產品<select name="product">
+            <optgroup label="戶外防風簾"><option value="outdoor-fr">戶外防風簾（頂級防焰款）</option></optgroup>
+            <optgroup label="百葉窗"><option value="basswood-full">全椴木百葉窗</option><option value="basswood-mini">小椴木百葉窗</option><option value="paulownia">桐木百葉窗</option><option value="composite">複合材百葉窗</option><option value="pvc">PVC 百葉窗</option><option value="teak">柚木百葉窗</option><option value="ash">水曲柳百葉窗</option></optgroup>
+          </select></label>
+          <label>寬度（公分）<input name="width" type="number" inputmode="numeric" min="1" max="700" step="1" placeholder="例如 180" required></label>
+          <label>高度（公分）<input name="height" type="number" inputmode="numeric" min="1" max="400" step="1" placeholder="例如 200" required></label>
+          <button type="submit" class="btn-arrow btn-primary">計算 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></button>
+          <p class="tw-calc-error" id="tw-calc-error" hidden></p>
+        </form>
+        <div class="tw-calc-result" aria-live="polite">
+          <div><p>預估金額</p><strong id="tw-calc-total">NT$ &mdash;</strong><p class="tw-calc-detail" id="tw-calc-detail"></p></div>
+          <p class="tw-calc-note">實際價格以到府丈量後的報價為準。</p>
+          <div class="tw-calc-actions">
+            <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-line" target="_blank" rel="noopener"><span class="line-dot" aria-hidden="true">LINE</span>LINE 諮詢</a>
+            <a href="contact-tw-v1.html" class="btn-arrow btn-primary">聯絡我們安排丈量 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showroom -->
+  <section class="showroom-band">
+    <div class="media sr-slides" role="region" aria-roledescription="carousel" aria-label="台北展示中心照片"><img src="images/tw-showroom/storefront.webp" alt="安妮格思台北展示中心的店面外觀" class="sr-slide is-active" data-i="0" width="1481" height="1106"><img src="images/tw-showroom/reception.webp" alt="展示中心入口的接待櫃台與拱形百葉窗" class="sr-slide" data-i="1" width="1600" height="1066" aria-hidden="true" loading="lazy"><img src="images/tw-showroom/overview.webp" alt="展示中心內部全景，客廳展示區與接待櫃台" class="sr-slide" data-i="2" width="1600" height="880" aria-hidden="true" loading="lazy"><img src="images/tw-showroom/lounge.webp" alt="客廳展示區的白色百葉窗與沙發" class="sr-slide" data-i="3" width="1600" height="1066" aria-hidden="true" loading="lazy"><img src="images/tw-showroom/shutter-bay.webp" alt="深色木質百葉窗與窗邊臥榻" class="sr-slide" data-i="4" width="1600" height="1066" aria-hidden="true" loading="lazy"><img src="images/tw-showroom/consult-table.webp" alt="諮詢長桌與百葉窗展示牆" class="sr-slide" data-i="5" width="1600" height="969" aria-hidden="true" loading="lazy"><img src="images/tw-showroom/shade-wall.webp" alt="室內窗簾樣品展示牆" class="sr-slide" data-i="6" width="1477" height="1108" aria-hidden="true" loading="lazy"><div class="sr-bar"><div class="sr-thumbs"><button type="button" class="sr-thumb" aria-current="true" aria-label="顯示第 1 張，共 7 張"><span class="sr-progress" aria-hidden="true"></span><img src="images/tw-showroom/storefront-thumb.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="顯示第 2 張，共 7 張"><span class="sr-progress" aria-hidden="true"></span><img src="images/tw-showroom/reception-thumb.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="顯示第 3 張，共 7 張"><span class="sr-progress" aria-hidden="true"></span><img src="images/tw-showroom/overview-thumb.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="顯示第 4 張，共 7 張"><span class="sr-progress" aria-hidden="true"></span><img src="images/tw-showroom/lounge-thumb.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="顯示第 5 張，共 7 張"><span class="sr-progress" aria-hidden="true"></span><img src="images/tw-showroom/shutter-bay-thumb.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="顯示第 6 張，共 7 張"><span class="sr-progress" aria-hidden="true"></span><img src="images/tw-showroom/consult-table-thumb.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="顯示第 7 張，共 7 張"><span class="sr-progress" aria-hidden="true"></span><img src="images/tw-showroom/shade-wall-thumb.webp" alt="" loading="lazy"></button></div><button type="button" class="sr-btn sr-play" aria-label="暫停輪播"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><rect x="7" y="6" width="3.5" height="12" rx="1"></rect><rect x="13.5" y="6" width="3.5" height="12" rx="1"></rect></svg></button></div><span class="sr-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></span></div>
+    <div class="showroom-content">
+      <h2 class="section-headline">歡迎來台北展示中心</h2>
+      <p class="showroom-text">台北市中山區龍江路 41 號</p>
+      <a class="tw-gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJuwcC5vmuQjQRRVlzaWCpfVE" target="_blank" rel="noopener"><span class="tw-gbadge-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span><b>4.9</b> · 41 則 Google 評論</span><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      <ul class="showroom-list">
+        <li><h3>實品展示</h3><p>親手操作戶外防風簾與百葉窗。</p></li>
+        <li><h3>布料樣本</h3><p>比較不同顏色與開孔率的面料。</p></li>
+        <li><h3>專人諮詢</h3><p>帶著陽台照片，現場幫你評估。</p></li>
+      </ul>
+      <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-primary" target="_blank" rel="noopener">LINE 預約參觀 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+    </div>
+  </section>
+
+  <!-- Google reviews: filled live from Google by netlify/functions/google-reviews.mjs. Stays hidden until reviews load. -->
+  <section id="reviews" class="tw-reviews container" aria-labelledby="reviews-title" hidden>
+    <div class="tw-reviews-head">
+      <h2 class="section-headline" id="reviews-title">客人怎麼說</h2>
+      <a class="tw-gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJuwcC5vmuQjQRRVlzaWCpfVE" target="_blank" rel="noopener" data-rv-badge><span class="tw-gbadge-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span data-rv-summary><b>4.9</b> · 41 則 Google 評論</span><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+    </div>
+    <ul class="tw-reviews-list" data-rv-list></ul>
+    <p class="tw-reviews-source">評論來自 Google 地圖。<a href="https://www.google.com/maps/place/?q=place_id:ChIJuwcC5vmuQjQRRVlzaWCpfVE" target="_blank" rel="noopener">在 Google 地圖看全部評論</a></p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq-section container">
+    <div class="faq-layout">
+      <div class="faq-intro">
+        <h2 class="section-headline">常見問題</h2>
+        <p class="faq-intro-text">丈量、時程、保固與服務範圍。產品的詳細問題請看各產品頁。</p>
+        <a href="faq-tw-v1.html" class="faq-all">查看所有常見問題</a>
+        <div class="faq-actions">
+          <a href="contact-tw-v1.html" class="btn-arrow btn-primary">聯絡我們安排丈量 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow" target="_blank" rel="noopener">LINE 詢問 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item is-open">
+          <button class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-trigger-1">
+            <span>到府丈量要收費嗎？</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
+            <div class="faq-panel-inner"><p class="faq-answer">百葉窗到府丈量免費。戶外防風簾的丈量費是 NT$1,000，正式下單後全額折抵訂單金額。也可以先透過 LINE 傳照片，免費做線上初步評估。</p></div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-trigger-2">
+            <span>從丈量到安裝要多久？</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
+            <div class="faq-panel-inner"><p class="faq-answer">百葉窗從下單到安裝約 6～8 週。戶外防風簾的時程，歡迎透過 LINE 詢問。</p></div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-trigger-3">
+            <span>保固多久？</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
+            <div class="faq-panel-inner"><p class="faq-answer">百葉窗提供 10 年保固，涵蓋結構變形、開裂、控制系統與漆面黃變。戶外防風簾提供原廠馬達與框體保固。</p></div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-trigger-4">
+            <span>服務範圍有哪些？</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
+            <div class="faq-panel-inner"><p class="faq-answer">全台都有在地售後團隊。歡迎透過 LINE 告訴我們你的地區，我們會為你安排。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing -->
+  <section class="paths" aria-labelledby="paths-title">
+    <div class="container">
+      <h2 class="section-headline" id="paths-title">準備好打造理想的窗景了嗎？</h2>
+      <div class="paths-grid">
+        <div class="path-card" id="get-started">
+          <h3 class="card-title">預約專人到府丈量</h3>
+          <p class="lead-text">先用 LINE 傳照片，我們幫你做免費的線上初步評估。</p>
+          <a href="contact-tw-v1.html" class="btn-arrow btn-primary">聯絡我們安排丈量 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+        <div class="path-card">
+          <h3 class="card-title">經銷據點</h3>
+          <p class="lead-text">北部、中部、南部都有合作經銷商，可以就近看樣品。</p>
+          <a href="contact-tw-v1.html#dealers" class="btn-arrow btn-primary">查看經銷據點 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles -->
+  <section id="insights" class="insights-section container">
+    <div class="insights-head">
+      <h2 class="section-headline">知識專欄</h2>
+      <a class="insights-all" href="blog-tw-v1.html">看所有文章 <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+    </div>
+    <div class="insights-grid">
+      <article class="article-card">
+        <div class="article-meta"><span>百葉窗</span><span>2026 年 9 月 13 日</span></div>
+        <a class="article-photo" href="https://onyxshutters.com.tw/furnishings/%e8%a3%9d%e4%bb%80%e9%ba%bc%e7%aa%97%e6%88%b6%e5%a5%bd%ef%bc%9f/" tabindex="-1" aria-hidden="true"><img src="images/tw-blog/b01.webp" alt="" loading="lazy"></a>
+        <h3 class="article-title"><a href="https://onyxshutters.com.tw/furnishings/%e8%a3%9d%e4%bb%80%e9%ba%bc%e7%aa%97%e6%88%b6%e5%a5%bd%ef%bc%9f/">裝什麼窗戶好？實木百葉窗優缺點、價格與挑選一次看懂</a></h3>
+        <a class="article-link" href="https://onyxshutters.com.tw/furnishings/%e8%a3%9d%e4%bb%80%e9%ba%bc%e7%aa%97%e6%88%b6%e5%a5%bd%ef%bc%9f/">閱讀文章 <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      </article>
+      <article class="article-card">
+        <div class="article-meta"><span>百葉窗</span><span>2026 年 9 月 13 日</span></div>
+        <a class="article-photo" href="https://onyxshutters.com.tw/furnishings/paulownia-shutters/" tabindex="-1" aria-hidden="true"><img src="images/tw-blog/b02.webp" alt="" loading="lazy"></a>
+        <h3 class="article-title"><a href="https://onyxshutters.com.tw/furnishings/paulownia-shutters/">預算與質感兼顧：桐木百葉窗優缺點與適合的空間</a></h3>
+        <a class="article-link" href="https://onyxshutters.com.tw/furnishings/paulownia-shutters/">閱讀文章 <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      </article>
+      <article class="article-card">
+        <div class="article-meta"><span>百葉窗</span><span>2026 年 9 月 13 日</span></div>
+        <a class="article-photo" href="https://onyxshutters.com.tw/furnishings/%e7%99%be%e8%91%89%e7%b0%be%e9%82%84%e6%98%af%e7%99%be%e8%91%89%e7%aa%97%ef%bc%9f%e4%ba%94%e5%a4%a7%e9%9d%a2%e5%90%91%e5%b9%ab%e5%8a%a9%e4%bd%a0%e5%81%9a%e5%87%ba%e6%ad%a3%e7%a2%ba%e6%b1%ba%e5%ae%9a/" tabindex="-1" aria-hidden="true"><img src="images/tw-blog/b03.webp" alt="" loading="lazy"></a>
+        <h3 class="article-title"><a href="https://onyxshutters.com.tw/furnishings/%e7%99%be%e8%91%89%e7%b0%be%e9%82%84%e6%98%af%e7%99%be%e8%91%89%e7%aa%97%ef%bc%9f%e4%ba%94%e5%a4%a7%e9%9d%a2%e5%90%91%e5%b9%ab%e5%8a%a9%e4%bd%a0%e5%81%9a%e5%87%ba%e6%ad%a3%e7%a2%ba%e6%b1%ba%e5%ae%9a/">百葉簾還是百葉窗？差異比較與 5 個挑選重點</a></h3>
+        <a class="article-link" href="https://onyxshutters.com.tw/furnishings/%e7%99%be%e8%91%89%e7%b0%be%e9%82%84%e6%98%af%e7%99%be%e8%91%89%e7%aa%97%ef%bc%9f%e4%ba%94%e5%a4%a7%e9%9d%a2%e5%90%91%e5%b9%ab%e5%8a%a9%e4%bd%a0%e5%81%9a%e5%87%ba%e6%ad%a3%e7%a2%ba%e6%b1%ba%e5%ae%9a/">閱讀文章 <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <div class="footer-cols">
+      <div><p class="footer-tagline">品味、質感與服務</p></div>
+      <div>
+        <h3 class="footer-col-heading">產品</h3>
+        <ul class="footer-links">
+          <li><a href="outdoor-tw-v1.html">戶外防風簾</a></li>
+          <li><a href="shutters-tw-v1.html">百葉窗</a></li>
+          <li><a href="#indoor">室內捲簾</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-heading">關於安妮格思</h3>
+        <ul class="footer-links">
+          <li><a href="faq-tw-v1.html">常見問題</a></li>
+          
+          <li><a href="blog-tw-v1.html">知識專欄</a></li>
+          <li><a href="contact-tw-v1.html#dealers">經銷據點</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-heading">聯絡我們</h3>
+        <ul class="footer-links">
+          <li><a href="https://line.me/R/ti/p/@zpq4140b" target="_blank" rel="noopener">LINE 官方帳號</a></li>
+          <li><a href="https://zh-tw.facebook.com/OnyxShutters" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="tel:+886228988110">02-2898-8110</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-logo">
+      <a href="index.html" style="display:inline-block"><img src="images/onyx-logo.svg" width="322" height="119" alt="安妮格思 ONYX 首頁"></a>
+    </div>
+
+    <div class="footer-legal">
+      <span>© 2026 安妮格思 ONYX 版權所有</span>
+      <span>台北市中山區龍江路 41 號</span>
+    </div>
+  </footer>
+
+  <dialog class="tw-drawer" id="tw-calc-drawer" aria-labelledby="tw-drawer-title">
+    <div class="tw-drawer-head">
+      <h2 id="tw-drawer-title">價格試算</h2>
+      <button type="button" class="tw-drawer-close" data-close-calc aria-label="關閉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="tw-drawer-body">
+      <p class="tw-drawer-lead">選好產品，輸入寬度與高度，馬上看到預估金額。</p>
+      <form id="tw-dlg-form" data-calc data-out="tw-dlg-total" data-err="tw-dlg-error" data-detail="tw-dlg-detail" novalidate>
+        <label>產品<select name="product"><optgroup label="戶外防風簾"><option value="outdoor-fr" selected>戶外防風簾（頂級防焰款）</option></optgroup><optgroup label="百葉窗"><option value="basswood-full">全椴木百葉窗</option><option value="basswood-mini">小椴木百葉窗</option><option value="paulownia">桐木百葉窗</option><option value="composite">複合材百葉窗</option><option value="pvc">PVC 百葉窗</option><option value="teak">柚木百葉窗</option><option value="ash">水曲柳百葉窗</option></optgroup></select></label>
+        <div class="tw-drawer-row">
+          <label>寬度（公分）<input name="width" type="number" inputmode="numeric" min="1" max="700" step="1" placeholder="例如 180" required></label>
+          <label>高度（公分）<input name="height" type="number" inputmode="numeric" min="1" max="400" step="1" placeholder="例如 200" required></label>
+        </div>
+        <p class="tw-drawer-error" id="tw-dlg-error" hidden></p>
+        <button type="submit" class="btn-arrow btn-primary">計算預估價格 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></button>
+      </form>
+      <div class="tw-drawer-result" aria-live="polite">
+        <p>預估金額</p>
+        <strong id="tw-dlg-total">NT$ &mdash;</strong>
+        <p class="tw-calc-detail" id="tw-dlg-detail"></p>
+        <p class="tw-drawer-note">實際價格以到府丈量後的報價為準。</p>
+      </div>
+    </div>
+    <div class="tw-drawer-foot">
+      <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-line" target="_blank" rel="noopener"><span class="line-dot" aria-hidden="true">LINE</span>LINE 諮詢</a>
+      <a href="contact-tw-v1.html" class="btn-arrow btn-primary" data-close-calc>聯絡我們安排丈量 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+    </div>
+  </dialog>
+  <script>
+    (function () {
+      'use strict';
+
+      var menuBtn = document.querySelector('.mobile-menu-toggle');
+      var mainNav = document.getElementById('main-nav');
+      function setMenu(open) {
+        menuBtn.setAttribute('aria-expanded', String(open));
+        mainNav.classList.toggle('is-open', open);
+      }
+      menuBtn.addEventListener('click', function () {
+        setMenu(menuBtn.getAttribute('aria-expanded') !== 'true');
+      });
+      mainNav.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setMenu(false);
+      });
+
+      // Shorten the header after scrolling. Two different thresholds stop it flickering,
+      // because shrinking the header shifts the page by a few pixels.
+      var header = document.querySelector('.site-header');
+      function sizeHeader() {
+        if (window.scrollY > 80) header.classList.add('is-scrolled');
+        else if (window.scrollY < 10) header.classList.remove('is-scrolled');
+      }
+      window.addEventListener('scroll', sizeHeader, { passive: true });
+      sizeHeader();
+
+      // Landing slideshow
+      var stage = document.querySelector('.stage');
+      if (stage) {
+      var scenes = stage.querySelectorAll('.scene');
+      var picks = Array.prototype.slice.call(stage.querySelectorAll('.pick'));
+      var toggle = stage.querySelector('.motion-toggle');
+      var current = 0;
+      // Headline and subtitle for each photo, in the same order as the scenes
+      var copy = [
+        { a: '為台灣氣候打造的', b: '戶外防風簾', sub: '擋風、擋雨、遮陽，收起來又能保留開闊的視野' },
+        { a: '隨心調整光線的', b: '百葉窗', sub: '實木、PVC 與複合材，依每扇窗的尺寸訂做' },
+        { a: '從簡約到溫暖的', b: '室內捲簾', sub: '四種款式，輕鬆調整光線與隱私' }
+      ];
+      var stageText = stage.querySelector('.stage-text');
+      var titleA = stage.querySelector('#stage-title .rise');
+      var titleB = stage.querySelector('#stage-title .rise-2 em');
+      var sub = document.getElementById('stage-sub');
+      var swapTimer = null;
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function setCopy(index) {
+        var c = copy[index];
+        if (!c || titleB.textContent === c.b) return;
+        function apply() { titleA.textContent = c.a; titleB.textContent = c.b; sub.textContent = c.sub; stageText.classList.remove('is-swapping'); }
+        clearTimeout(swapTimer);
+        if (calm) { apply(); return; }
+        stageText.classList.add('is-swapping');
+        swapTimer = setTimeout(apply, 250);
+      }
+      function showScene(index) {
+        current = index;
+        setCopy(index);
+        picks.forEach(function (pick, i) {
+          var on = i === index;
+          pick.classList.toggle('is-active', on);
+          scenes[i].classList.toggle('is-active', on);
+          scenes[i].setAttribute('aria-hidden', String(!on));
+        });
+      }
+      function setPlaying(playing) {
+        stage.classList.toggle('is-playing', playing);
+        toggle.textContent = playing ? '暫停輪播' : '播放輪播';
+      }
+      picks.forEach(function (pick) {
+        // The progress bar finishing is the timer for the next photo
+        pick.querySelector('.pick-progress').addEventListener('animationend', function () {
+          showScene((current + 1) % picks.length);
+        });
+      });
+      toggle.addEventListener('click', function () { setPlaying(!stage.classList.contains('is-playing')); });
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        toggle.hidden = false;
+        setPlaying(true);
+      }
+      }
+
+      // Product photo tabs, one independent set per tab list
+      document.querySelectorAll('.material-tabs').forEach(function (list) {
+        var tabs = Array.prototype.slice.call(list.querySelectorAll('.material-tab'));
+        function select(tab) {
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute('aria-selected', String(on));
+            t.tabIndex = on ? 0 : -1;
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+          });
+        }
+        tabs.forEach(function (tab, i) {
+          tab.addEventListener('click', function () { select(tab); });
+          tab.addEventListener('keydown', function (event) {
+            var step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+            if (!step) return;
+            event.preventDefault();
+            var next = tabs[(i + step + tabs.length) % tabs.length];
+            select(next);
+            next.focus();
+          });
+        });
+      });
+
+      document.querySelectorAll('.faq-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var item = trigger.closest('.faq-item');
+          var isOpen = item.classList.contains('is-open');
+          item.classList.toggle('is-open', !isOpen);
+          trigger.setAttribute('aria-expanded', String(!isOpen));
+        });
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var RATES = { 'basswood-full': 1400 };  // NT$ per 才. Others to be confirmed.
+      var CAI = 900, MIN_CAI = 20;
+      function money(n) { return 'NT$ ' + Math.round(n).toLocaleString('zh-TW'); }
+      document.querySelectorAll('form[data-calc]').forEach(function (form) {
+        var out = document.getElementById(form.dataset.out);
+        var err = document.getElementById(form.dataset.err);
+        var detail = document.getElementById(form.dataset.detail);
+        function reset() { out.textContent = 'NT$ —'; detail.textContent = ''; }
+        form.product.addEventListener('change', reset);
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var w = Number(form.width.value), h = Number(form.height.value);
+          if (!w || !h || w <= 0 || h <= 0) { err.textContent = '請輸入寬度與高度（公分）。'; err.hidden = false; reset(); return; }
+          err.hidden = true;
+          var rate = RATES[form.product.value];
+          if (!rate) { out.textContent = '請洽詢'; detail.textContent = '這款的價格請用 LINE 詢問，或聯絡我們安排丈量。'; return; }
+          var cai = w * h / CAI, billed = Math.max(cai, MIN_CAI);
+          out.textContent = money(billed * rate);
+          detail.textContent = cai < MIN_CAI
+            ? '未滿 ' + MIN_CAI + ' 才，以最低 ' + MIN_CAI + ' 才計價（每才 ' + money(rate) + '）。'
+            : '約 ' + cai.toFixed(1) + ' 才 × 每才 ' + money(rate) + '。';
+        });
+      });
+    })();
+  </script>
+
+  <script>
+    // Price calculator drawer: opens from any [data-open-calc] link, or when the address ends in #calc
+    (function () {
+      var d = document.getElementById('tw-calc-drawer');
+      if (!d) return;
+      var opener = null;
+      function open(from) {
+        opener = from || null;
+        var menu = document.getElementById('main-nav');
+        if (menu && menu.classList.contains('is-open')) { var t = document.querySelector('.mobile-menu-toggle'); if (t) t.click(); }
+        if (!d.open) d.showModal();
+        var w = d.querySelector('input[name=width]'); if (w) w.focus();
+      }
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('[data-open-calc]');
+        if (a) { e.preventDefault(); open(a); return; }
+        if (e.target.closest('[data-close-calc]')) d.close();
+      });
+      d.addEventListener('click', function (e) { if (e.target === d) d.close(); });  // tap outside the panel
+      d.addEventListener('close', function () { if (opener) opener.focus(); });
+      if (location.hash === '#calc') open();
+      window.addEventListener('hashchange', function () { if (location.hash === '#calc') open(); });
+    })();
+  </script>
+<script>
+  (function () {
+    document.querySelectorAll('.sr-slides').forEach(function (box) {
+      var slides = box.querySelectorAll('.sr-slide'), thumbs = box.querySelectorAll('.sr-thumb'), play = box.querySelector('.sr-play'), live = box.querySelector('.sr-live');
+      var cur = 0, x0 = null, DELAY = 5000, timer = null, held = false, seen = false;
+      var paused = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var PAUSE_ICON = play.innerHTML, PLAY_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a.75.75 0 0 0 1.14.64l10.4-6.5a.75.75 0 0 0 0-1.28L9.14 4.86A.75.75 0 0 0 8 5.5z"></path></svg>';
+      function go(i, byUser) {
+        cur = (i + slides.length) % slides.length;
+        slides.forEach(function (s, k) { var on = k === cur; s.classList.toggle('is-active', on); if (on) { s.removeAttribute('aria-hidden'); s.loading = 'eager'; } else s.setAttribute('aria-hidden', 'true'); });
+        thumbs.forEach(function (t, k) { if (k === cur) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
+        slides[(cur + 1) % slides.length].loading = 'eager';
+        if (byUser) live.textContent = '第 ' + (cur + 1) + ' 張，共 ' + slides.length + ' 張';
+        schedule(true);
+      }
+      var left = DELAY, started = 0;   // time left on the current photo, so a hold resumes instead of starting over
+      function schedule(restart) {
+        clearTimeout(timer);
+        if (started) { left -= Date.now() - started; started = 0; }
+        var running = !paused && seen && !document.hidden;
+        box.classList.toggle('is-held', held);
+        if (restart || !running) { left = DELAY; box.classList.remove('is-playing'); void box.offsetWidth; }
+        if (running) {
+          box.classList.add('is-playing');
+          if (!held) { started = Date.now(); timer = setTimeout(function () { go(cur + 1); }, Math.max(left, 0)); }
+        }
+      }
+      function setPaused(p) {
+        paused = p;
+        play.innerHTML = p ? PLAY_ICON : PAUSE_ICON;
+        play.setAttribute('aria-label', p ? '播放輪播' : '暫停輪播');
+        schedule(true);
+      }
+      play.addEventListener('click', function () { setPaused(!paused); });
+      thumbs.forEach(function (t, k) { t.addEventListener('click', function () { go(k, true); }); });
+      // hold while the pointer is on the thumbnails, or keyboard focus is in the slideshow
+      var bar = box.querySelector('.sr-bar');
+      bar.addEventListener('mouseenter', function () { held = true; schedule(); });
+      bar.addEventListener('mouseleave', function () { held = false; schedule(); });
+      box.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible')) { held = true; schedule(); } });
+      box.addEventListener('focusout', function (e) { if (!box.contains(e.relatedTarget) && held) { held = false; schedule(); } });
+      document.addEventListener('visibilitychange', function () { schedule(true); });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { var was = seen; seen = es[0].isIntersecting; if (seen !== was) schedule(true); }, { threshold: 0.25 }).observe(box);
+      else seen = true;
+      box.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { go(cur - 1, true); e.preventDefault(); } if (e.key === 'ArrowRight') { go(cur + 1, true); e.preventDefault(); } });
+      box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1), true); x0 = null; });
+      setPaused(paused);
+    });
+  })();
+</script>
+<script>
+  // Live Google reviews. Only shows once the site is on Netlify with a Google key set (see netlify/functions/google-reviews.mjs).
+  (function () {
+    var sec = document.getElementById('reviews');
+    if (!sec || !window.fetch || location.protocol === 'file:') return;
+    var STAR = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>';
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+    fetch('/.netlify/functions/google-reviews').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+      var list = (d.reviews || []).filter(function (v) { return v.text; }).slice(0, 5);
+      if (!list.length) return;
+      if (d.rating && d.count) sec.querySelector('[data-rv-summary]').innerHTML = '<b>' + esc(d.rating.toFixed(1)) + '</b> · ' + esc(d.count) + ' 則 Google 評論';
+      if (d.mapsUrl) sec.querySelectorAll('a[href*="google.com/maps"]').forEach(function (a) { a.href = d.mapsUrl; });
+      sec.querySelector('[data-rv-list]').innerHTML = list.map(function (v) {
+        var stars = '<span class="tw-review-stars" role="img" aria-label="' + esc(v.rating) + ' 顆星">' + new Array((v.rating | 0) + 1).join(STAR) + '</span>';
+        var who = v.authorUrl ? '<a href="' + esc(v.authorUrl) + '" target="_blank" rel="noopener">' + esc(v.author) + '</a>' : esc(v.author);
+        var photo = v.authorPhoto ? '<img src="' + esc(v.authorPhoto) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '';
+        return '<li class="tw-review">' + stars + '<p class="tw-review-text">' + esc(v.text) + '</p><p class="tw-review-by">' + photo + '<span>' + who + (v.when ? ' · ' + esc(v.when) : '') + '</span></p></li>';
+      }).join('');
+      sec.hidden = false;
+    }).catch(function () {});
+  })();
+</script>
+</body>
+</html>
