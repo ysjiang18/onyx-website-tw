@@ -1383,8 +1383,6 @@
       .spec-groups .spec-group:nth-child(2) li:last-child, .spec-groups .spec-group:nth-child(3) li { grid-row: span 2; }
     }
     /* Outdoor shades: same frame as the other lines, but its rows keep their photo thumbnails */
-    @media (min-width: 1101px) {
-    }
     @media (min-width: 761px) and (max-width: 1100px) { .explorer.explorer--photos .material-tabs { grid-template-columns: repeat(5, 1fr); } }
       /* Spec tiles stack on tablet and mobile */
     @media (max-width: 1100px) {
@@ -1621,27 +1619,6 @@
     .tw-gbadge b { font-weight: 700; }
     .tw-gbadge-g { flex: none; }
     .tw-gbadge-stars { display: inline-flex; color: #e0a526; }
-    .tw-reviews { padding-top: 80px; padding-bottom: 32px; }
-    .tw-reviews-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
-    .tw-reviews-head .tw-gbadge { margin-top: 0; }
-    .tw-reviews-list { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
-    .tw-review { display: flex; flex-direction: column; gap: 12px; padding: 24px; background: var(--bg-raised); }
-    .tw-review-stars { display: inline-flex; color: #e0a526; }
-    .tw-review-text { font-size: 16px; line-height: 26px; color: var(--ink-primary); display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
-    .tw-review-by { margin-top: auto; display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
-    .tw-review-by img { width: 32px; height: 32px; border-radius: 50%; }
-    .tw-review-by a { color: var(--ink-primary); }
-    .tw-reviews-source { margin-top: 16px; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
-    .tw-reviews-source a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
-    @media (min-width: 1101px) { .tw-reviews-list > li:first-child:nth-last-child(3n+2) { grid-column: span 2; } .tw-reviews-list > li:first-child:nth-last-child(3n+1):not(:only-child) { grid-column: span 3; } }
-    @media (max-width: 1100px) { .tw-reviews-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (min-width: 761px) and (max-width: 1100px) { .tw-reviews-list > li:first-child:nth-last-child(odd) { grid-column: span 2; } }
-    @media (max-width: 760px) {
-      .tw-reviews { padding-top: 56px; }
-      .tw-reviews-list { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-right: calc(-1 * var(--gutter, 20px)); padding-right: var(--gutter, 20px); }
-      .tw-reviews-list::-webkit-scrollbar { display: none; }
-      .tw-reviews-list > li { flex: 0 0 84%; scroll-snap-align: start; }
-    }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "到府丈量要收費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "百葉窗到府丈量免費。戶外防風簾的丈量費是 NT$1,000，正式下單後全額折抵訂單金額。也可以先透過 LINE 傳照片，免費做線上初步評估。"}}]}</script>
 </head>
@@ -1917,15 +1894,6 @@
     </div>
   </section>
 
-  <!-- Google reviews: filled live from Google by netlify/functions/google-reviews.mjs. Stays hidden until reviews load. -->
-  <section id="reviews" class="tw-reviews container" aria-labelledby="reviews-title" hidden>
-    <div class="tw-reviews-head">
-      <h2 class="section-headline" id="reviews-title">客人怎麼說</h2>
-      <a class="tw-gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJuwcC5vmuQjQRRVlzaWCpfVE" target="_blank" rel="noopener" data-rv-badge><svg class="tw-gbadge-g" viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="tw-gbadge-stars" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span data-rv-summary><b>4.9</b> · 41 則 Google 評論</span><svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
-    </div>
-    <ul class="tw-reviews-list" data-rv-list></ul>
-    <p class="tw-reviews-source">評論來自 Google 地圖。<a href="https://www.google.com/maps/place/?q=place_id:ChIJuwcC5vmuQjQRRVlzaWCpfVE" target="_blank" rel="noopener">在 Google 地圖看全部評論</a></p>
-  </section>
 
   <!-- FAQ -->
   <section id="faq" class="faq-section container">
@@ -2314,28 +2282,6 @@
       box.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1), true); x0 = null; });
       setPaused(paused);
     });
-  })();
-</script>
-<script>
-  // Live Google reviews. Only shows once the site is on Netlify with a Google key set (see netlify/functions/google-reviews.mjs).
-  (function () {
-    var sec = document.getElementById('reviews');
-    if (!sec || !window.fetch || location.protocol === 'file:') return;
-    var STAR = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>';
-    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-    fetch('/.netlify/functions/google-reviews').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
-      var list = (d.reviews || []).filter(function (v) { return v.text; }).slice(0, 5);
-      if (!list.length) return;
-      if (d.rating && d.count) sec.querySelector('[data-rv-summary]').innerHTML = '<b>' + esc(d.rating.toFixed(1)) + '</b> · ' + esc(d.count) + ' 則 Google 評論';
-      if (d.mapsUrl) sec.querySelectorAll('a[href*="google.com/maps"]').forEach(function (a) { a.href = d.mapsUrl; });
-      sec.querySelector('[data-rv-list]').innerHTML = list.map(function (v) {
-        var stars = '<span class="tw-review-stars" role="img" aria-label="' + esc(v.rating) + ' 顆星">' + new Array((v.rating | 0) + 1).join(STAR) + '</span>';
-        var who = v.authorUrl ? '<a href="' + esc(v.authorUrl) + '" target="_blank" rel="noopener">' + esc(v.author) + '</a>' : esc(v.author);
-        var photo = v.authorPhoto ? '<img src="' + esc(v.authorPhoto) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '';
-        return '<li class="tw-review">' + stars + '<p class="tw-review-text">' + esc(v.text) + '</p><p class="tw-review-by">' + photo + '<span>' + who + (v.when ? ' · ' + esc(v.when) : '') + '</span></p></li>';
-      }).join('');
-      sec.hidden = false;
-    }).catch(function () {});
   })();
 </script>
 </body>

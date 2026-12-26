@@ -8,7 +8,9 @@ The Taiwan site, hosted on Netlify. Every change pushed to `main` goes live on N
 | --- | --- |
 | `site/` | The pages and images. Edit these to change the site. |
 | `site/images/` | Photos. `tw-showroom/` holds the Taipei showroom slideshow. |
-| `netlify/functions/google-reviews.mjs` | Loads the showroom's Google rating and 5 newest reviews onto the home page. |
+| `site/furnishings/`, `site/life-style/`, `site/children-safty-and-pets/` | The 35 blog articles, moved from WordPress at their original addresses so Google rankings carry over. |
+| `site/css/blog.css` | Shared styles for the article pages. |
+| `netlify/functions/google-reviews.mjs` | Not used right now. The site shows only the Google rating and a link to Google Maps. |
 | `scripts/build.mjs` | Copies `site/` for Netlify and keeps the site hidden from Google while `NOINDEX` is on. |
 
 ## Netlify settings
@@ -18,13 +20,12 @@ The Taiwan site, hosted on Netlify. Every change pushed to `main` goes live on N
 | Build command | `node scripts/build.mjs` (already in `netlify.toml`) |
 | Publish directory | `_site` |
 | `NOINDEX` | `true` until launch day. Delete it to let Google list the site. |
-| `GOOGLE_PLACES_KEY` | A Google Cloud key with "Places API (New)" turned on. Without it, the reviews section stays hidden. |
 
 ## Before launch
 
 - [ ] Rename pages to match the current WordPress addresses, or add redirects, so Google rankings carry over
 - [ ] Fill in the content from the stakeholder questions (indoor shades, fabrics and colors, lead times, warranty)
-- [ ] Add `GOOGLE_PLACES_KEY` in Netlify
+- [ ] Update the Google rating number (4.9 · 41 則) by hand now and then
 - [ ] Delete `NOINDEX` and point onyxshutters.com.tw to Netlify
 - [ ] Set up TinaCMS so the team can edit text and photos without code
 
