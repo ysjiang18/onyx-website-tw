@@ -1397,7 +1397,9 @@
     .tw-blog-cta p { margin-top: 6px; color: var(--ink-muted); }
     .tw-blog-cta .tw-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn-line { gap: 10px; }
-    .btn-line .line-dot { width: 20px; height: 20px; border-radius: 6px; background: #06C755; display: inline-flex; align-items: center; justify-content: center; color: #fff; font-size: 9px; font-weight: 700; }
+    .line-icon { width: 22px; height: 22px; flex: none; }
+    .btn-header-find { gap: 8px; }
+    .btn-arrow:not(.btn-line) .line-icon { margin-right: 10px; }
     @media (max-width: 760px) {
       .tw-filters { flex-wrap: nowrap; overflow-x: auto; margin-right: -20px; padding-right: 20px; }
       .tw-filter { flex: 0 0 auto; }
@@ -1473,7 +1475,7 @@
       </nav>
     </div>
     <div class="header-right">
-      <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-header-find" target="_blank" rel="noopener">LINE 諮詢</a>
+      <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-header-find" target="_blank" rel="noopener"><img class="line-icon" src="images/line-icon.svg" width="22" height="22" alt="">LINE 諮詢</a>
       <a href="contact-tw-v1.html" class="btn-header-partner">聯絡我們安排丈量</a>
     </div>
     <div class="header-rule" aria-hidden="true"></div>
@@ -1737,7 +1739,7 @@
     <section class="tw-blog-cta" aria-labelledby="cta-title">
       <div><h2 id="cta-title">還有問題？直接問我們</h2><p>傳窗戶或陽台照片到 LINE，我們幫你初步評估。</p></div>
       <div class="tw-actions">
-        <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-line" target="_blank" rel="noopener"><span class="line-dot" aria-hidden="true">LINE</span>LINE 免費諮詢</a>
+        <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-line" target="_blank" rel="noopener"><img class="line-icon" src="images/line-icon.svg" width="22" height="22" alt="">LINE 免費諮詢</a>
         <a href="contact-tw-v1.html" class="btn-arrow btn-primary">聯絡我們安排丈量 <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
       </div>
     </section>
@@ -1806,7 +1808,7 @@
       </div>
     </div>
     <div class="tw-drawer-foot">
-      <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-line" target="_blank" rel="noopener"><span class="line-dot" aria-hidden="true">LINE</span>LINE 諮詢</a>
+      <a href="https://line.me/R/ti/p/@zpq4140b" class="btn-arrow btn-line" target="_blank" rel="noopener"><img class="line-icon" src="images/line-icon.svg" width="22" height="22" alt="">LINE 諮詢</a>
       <a href="contact-tw-v1.html" class="btn-arrow btn-primary" data-close-calc>聯絡我們安排丈量 <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
     </div>
   </dialog>
